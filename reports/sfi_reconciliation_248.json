@@ -1,0 +1,309 @@
+{
+  "source_document": "Siddha_Formulary_of_India_Part_1.pdf",
+  "declared_denominator": 248,
+  "denominator_verified_sources": [
+    "SFI Part I Introduction (p. xv)",
+    "Section Group Indices 1-23",
+    "Appendix V Cross Indices (Sl. No. 1-248, PDF pp. 279-281)"
+  ],
+  "baseline_pass1_emitted": 236,
+  "baseline_pass1_true_matches": 235,
+  "baseline_pass1_false_splits": 1,
+  "baseline_pass1_recall": 0.9476,
+  "post_recovery_extracted_total": 247,
+  "post_recovery_false_splits": 0,
+  "post_recovery_recovered_count": 12,
+  "post_recovery_recall": 0.996,
+  "irrecoverable_count": 1,
+  "baseline_misses_catalog": [
+    {
+      "section_ref": "6:19",
+      "book_name": "Purnac Cantirotayam",
+      "printed_page": 41,
+      "pdf_page": 57,
+      "baseline_cause": "OCR prefix noise ('Sf 6:19') missed header strip",
+      "recovery_status": "RECOVERED"
+    },
+    {
+      "section_ref": "6:23",
+      "book_name": "Tanka Uram",
+      "printed_page": 42,
+      "pdf_page": 58,
+      "baseline_cause": "Trailing OCR pipe/colon ('TANKA URAM | :') failed header regex",
+      "recovery_status": "RECOVERED"
+    },
+    {
+      "section_ref": "7:3",
+      "book_name": "Korocanait Tukal",
+      "printed_page": 48,
+      "pdf_page": 64,
+      "baseline_cause": "OCR digit split ('7 1:3') + ingredient '1.' -> '|.'",
+      "recovery_status": "RECOVERED"
+    },
+    {
+      "section_ref": "13:15",
+      "book_name": "Kankaca Mattirai (Punkati Mattirai)",
+      "printed_page": 89,
+      "pdf_page": 105,
+      "baseline_cause": "Internal OCR pipe ('KANKACA | MATTIRAI') broke title regex",
+      "recovery_status": "RECOVERED"
+    },
+    {
+      "section_ref": "13:27",
+      "book_name": "Pirammananta Pairavam",
+      "printed_page": 93,
+      "pdf_page": 109,
+      "baseline_cause": "OCR digit '43: 27' + smart-quote suffix outside ASCII class",
+      "recovery_status": "RECOVERED"
+    },
+    {
+      "section_ref": "15:11",
+      "book_name": "Vilvati Ilakam",
+      "printed_page": 122,
+      "pdf_page": 138,
+      "baseline_cause": "Over-broad bullet regex stripped '15. ' off '15. 11 VILVATI ILAKAM'",
+      "recovery_status": "RECOVERED"
+    },
+    {
+      "section_ref": "17:3",
+      "book_name": "Cintil Ney",
+      "printed_page": 132,
+      "pdf_page": 148,
+      "baseline_cause": "Column-top horizontal rule clipped heading under --psm 6 (merged into 17:2); recovered via --psm 4 top-column crop",
+      "recovery_status": "RECOVERED"
+    },
+    {
+      "section_ref": "19:3",
+      "book_name": "Palakkirampup Pakkuva Venney",
+      "printed_page": 142,
+      "pdf_page": 158,
+      "baseline_cause": "OCR dropped leading '1' ('9:3' vs active section 19)",
+      "recovery_status": "RECOVERED"
+    },
+    {
+      "section_ref": "21:3",
+      "book_name": "Cintil Curanam",
+      "printed_page": 152,
+      "pdf_page": 168,
+      "baseline_cause": "Column-top horizontal rule clipped heading under --psm 6 (merged into 21:2); recovered via --psm 4 top-column crop",
+      "recovery_status": "RECOVERED"
+    },
+    {
+      "section_ref": "21:14",
+      "book_name": "Talicatic Curanam",
+      "printed_page": 155,
+      "pdf_page": 171,
+      "baseline_cause": "OCR dropped leading '2' ('- 1:14' vs active section 21)",
+      "recovery_status": "RECOVERED"
+    },
+    {
+      "section_ref": "22:9",
+      "book_name": "Pitta Curak Kutinir (Pitta Veppuk Kutinir)",
+      "printed_page": 162,
+      "pdf_page": 178,
+      "baseline_cause": "Wrapped 2-line heading with smart quotes missed line 1 & emitted spurious 'VEPPUK KUTINIR)' on line 2",
+      "recovery_status": "RECOVERED (spurious duplicate removed)"
+    },
+    {
+      "section_ref": "22:11",
+      "book_name": "Tiraksaik Kutinir",
+      "printed_page": 162,
+      "pdf_page": 178,
+      "baseline_cause": "Broken horizontal dotted rule cuts through title glyphs ('TA 1 QUE TERS ATK KOFINIR'); undecodable under --psm 6 and --psm 4",
+      "recovery_status": "IRRECOVERABLE_OCR_DAMAGE"
+    },
+    {
+      "section_ref": "23:5",
+      "book_name": "Paccai Eruvai",
+      "printed_page": 166,
+      "pdf_page": 182,
+      "baseline_cause": "OCR misread '23:5' as '/ 93:5' with trailing '| E'",
+      "recovery_status": "RECOVERED"
+    }
+  ],
+  "section_reconciliation": [
+    {
+      "section": 1,
+      "dosage_category": "Karpam",
+      "declared_count": 4,
+      "recovered_count": 4,
+      "delta": 0
+    },
+    {
+      "section": 2,
+      "dosage_category": "Cunnam",
+      "declared_count": 2,
+      "recovered_count": 2,
+      "delta": 0
+    },
+    {
+      "section": 3,
+      "dosage_category": "Kalanku",
+      "declared_count": 1,
+      "recovered_count": 1,
+      "delta": 0
+    },
+    {
+      "section": 4,
+      "dosage_category": "Kattu",
+      "declared_count": 4,
+      "recovered_count": 4,
+      "delta": 0
+    },
+    {
+      "section": 5,
+      "dosage_category": "Parpam",
+      "declared_count": 27,
+      "recovered_count": 27,
+      "delta": 0
+    },
+    {
+      "section": 6,
+      "dosage_category": "Centuram",
+      "declared_count": 27,
+      "recovered_count": 27,
+      "delta": 0
+    },
+    {
+      "section": 7,
+      "dosage_category": "Karuppu",
+      "declared_count": 5,
+      "recovered_count": 5,
+      "delta": 0
+    },
+    {
+      "section": 8,
+      "dosage_category": "Patankam",
+      "declared_count": 3,
+      "recovered_count": 3,
+      "delta": 0
+    },
+    {
+      "section": 9,
+      "dosage_category": "Kulampu",
+      "declared_count": 6,
+      "recovered_count": 6,
+      "delta": 0
+    },
+    {
+      "section": 10,
+      "dosage_category": "Meluku",
+      "declared_count": 11,
+      "recovered_count": 11,
+      "delta": 0
+    },
+    {
+      "section": 11,
+      "dosage_category": "Tinir",
+      "declared_count": 2,
+      "recovered_count": 2,
+      "delta": 0
+    },
+    {
+      "section": 12,
+      "dosage_category": "Tiravakam",
+      "declared_count": 1,
+      "recovered_count": 1,
+      "delta": 0
+    },
+    {
+      "section": 13,
+      "dosage_category": "Mattirai / Kulikai",
+      "declared_count": 36,
+      "recovered_count": 36,
+      "delta": 0
+    },
+    {
+      "section": 14,
+      "dosage_category": "Tailam",
+      "declared_count": 41,
+      "recovered_count": 41,
+      "delta": 0
+    },
+    {
+      "section": 15,
+      "dosage_category": "Ilakam",
+      "declared_count": 12,
+      "recovered_count": 12,
+      "delta": 0
+    },
+    {
+      "section": 16,
+      "dosage_category": "Iracayanam",
+      "declared_count": 4,
+      "recovered_count": 4,
+      "delta": 0
+    },
+    {
+      "section": 17,
+      "dosage_category": "Ney",
+      "declared_count": 9,
+      "recovered_count": 9,
+      "delta": 0
+    },
+    {
+      "section": 18,
+      "dosage_category": "Manappaku",
+      "declared_count": 3,
+      "recovered_count": 3,
+      "delta": 0
+    },
+    {
+      "section": 19,
+      "dosage_category": "Venney",
+      "declared_count": 4,
+      "recovered_count": 4,
+      "delta": 0
+    },
+    {
+      "section": 20,
+      "dosage_category": "Vatakam",
+      "declared_count": 5,
+      "recovered_count": 5,
+      "delta": 0
+    },
+    {
+      "section": 21,
+      "dosage_category": "Curanam",
+      "declared_count": 18,
+      "recovered_count": 18,
+      "delta": 0
+    },
+    {
+      "section": 22,
+      "dosage_category": "Kutinir",
+      "declared_count": 12,
+      "recovered_count": 11,
+      "delta": -1
+    },
+    {
+      "section": 23,
+      "dosage_category": "Pura Maruntukal",
+      "declared_count": 11,
+      "recovered_count": 11,
+      "delta": 0
+    }
+  ],
+  "single_drug_tables": {
+    "plant": {
+      "declared_book_total": 311,
+      "combined_line_46_47": true,
+      "parsed_count": 310,
+      "resolved_botanical_count": 304,
+      "blank_in_printed_book_unresolved": 6,
+      "by_extraction_method": {
+        "tesseract_450dpi_psm6": 241,
+        "visual_page_image_transcription": 69
+      }
+    },
+    "metal_or_mineral": {
+      "declared_book_total": 93,
+      "parsed_count": 93
+    },
+    "animal": {
+      "declared_book_total": 48,
+      "parsed_count": 48
+    }
+  },
+  "provenance": "PRIMARY_SOURCE_VERIFIED"
+}

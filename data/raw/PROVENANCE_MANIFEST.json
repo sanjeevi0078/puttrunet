@@ -1,0 +1,482 @@
+{
+  "generated_at_utc": "2026-11-14T07:54:32.449519+00:00",
+  "synthetic_data_permitted": false,
+  "datasets": {
+    "imppat3_plants": {
+      "source_url": "https://cb.imsc.res.in/imppat/images/Batch_Download/Plant_Information_IMPPAT.tsv",
+      "local_path": "data/raw/imppat3/Plant_Information_IMPPAT.tsv",
+      "bytes": 541093,
+      "sha256": "f68c4f57ee1a58079147bf40c4cec03d647c2e2354e77e058db6e7620e450011",
+      "line_count": 4155,
+      "citation": "IMPPAT 3.0 (5 September 2026 release: 4,154 plants / 18,314 phytochemicals / 196,220 plant-part-phytochemical associations); 2.0 paper: Vivek-Ananth et al., ACS Omega 8:9, 2023"
+    },
+    "imppat3_phytochemicals": {
+      "source_url": "https://cb.imsc.res.in/imppat/images/Batch_Download/Chemical_Information_IMPPAT_Phytochemicals.tsv",
+      "local_path": "data/raw/imppat3/Chemical_Information_IMPPAT_Phytochemicals.tsv",
+      "bytes": 9901357,
+      "sha256": "f1610d4d529f57feba65f673090227bb66b243e855d88d8b2d6816a20a948e9f",
+      "line_count": 18315,
+      "citation": "IMPPAT 3.0 Phytochemical Chemical & Structural Information (5 September 2026 release, 18,314 phytochemicals; 2.0 paper: Vivek-Ananth et al., ACS Omega 8:9, 2023)"
+    },
+    "imppat3_plant_phytochemical_links": {
+      "source_url": "https://cb.imsc.res.in/imppat/images/Batch_Download/IMPPAT_Phytochemical_Plant_Association.tsv",
+      "local_path": "data/raw/imppat3/IMPPAT_Phytochemical_Plant_Association.tsv",
+      "bytes": 14724808,
+      "sha256": "8c86875b1a3377122611d72d4a4067cfce26af9f770fb874b94f62b1fa9d4864",
+      "line_count": 196221,
+      "citation": "IMPPAT 3.0 Plant-Part-Phytochemical Associations (5 September 2026 release, 196,220 associations; 2.0 paper: Vivek-Ananth et al., ACS Omega 8:9, 2023)"
+    },
+    "imppat3_targets": {
+      "source_url": "https://cb.imsc.res.in/imppat/images/Batch_Download/Target_IMPPAT_Phytochemicals.tsv",
+      "local_path": "data/raw/imppat3/Target_IMPPAT_Phytochemicals.tsv",
+      "bytes": 2238310,
+      "sha256": "87bcdfb01f78e7f783a33dfa8a76adcb68539b97eda0bccac2929342347910a1",
+      "line_count": 38843,
+      "citation": "IMPPAT 3.0 Experimentally Supported Phytochemical-Human Target Associations (5 September 2026 release; 2.0 paper: Vivek-Ananth et al., ACS Omega 8:9, 2023)"
+    },
+    "imppat3_bioactivity": {
+      "source_url": "https://cb.imsc.res.in/imppat/images/Batch_Download/Bioactivity_IMPPAT_Phytochemicals.tsv",
+      "local_path": "data/raw/imppat3/Bioactivity_IMPPAT_Phytochemicals.tsv",
+      "bytes": 2864778,
+      "sha256": "6a8aeaa8d7350c2513decf52733da50fbe1917e88cd6f187299a8b88b007e33e",
+      "line_count": 31813,
+      "citation": "IMPPAT 3.0 Measured Phytochemical Bioactivities (5 September 2026 release; 2.0 paper: Vivek-Ananth et al., ACS Omega 8:9, 2023)"
+    },
+    "imppat3_therapeutic_uses": {
+      "source_url": "https://cb.imsc.res.in/imppat/images/Batch_Download/IMPPAT_TherapeuticUse_Plant_Association.tsv",
+      "local_path": "data/raw/imppat3/IMPPAT_TherapeuticUse_Plant_Association.tsv",
+      "bytes": 7356547,
+      "sha256": "dab0c68bbda8553947dd3b645e0c9931eeeaccf977c41c27539c5dd5eb09f77e",
+      "line_count": 94262,
+      "citation": "IMPPAT 3.0 Plant-Part-Therapeutic Use Associations (5 September 2026 release; 2.0 paper: Vivek-Ananth et al., ACS Omega 8:9, 2023)"
+    },
+    "imppat3_single_formulations": {
+      "source_url": "https://cb.imsc.res.in/imppat/images/Batch_Download/IMPPAT_SingleHerbalFormulations.tsv",
+      "local_path": "data/raw/imppat3/IMPPAT_SingleHerbalFormulations.tsv",
+      "bytes": 303826,
+      "sha256": "b582f10e72843d75063b9eea25c20ee0f9de30871edd93c3a76fdc0fd2b00295",
+      "line_count": 542,
+      "citation": "IMPPAT 3.0 Single Herbal Formulations (5 September 2026 release; 2.0 paper: Vivek-Ananth et al., ACS Omega 8:9, 2023)"
+    },
+    "imppat3_polyherbal_afi_schema_ref": {
+      "source_url": "https://cb.imsc.res.in/imppat/images/Batch_Download/IMPPAT_PolyHerbalFormulations.tsv",
+      "local_path": "data/raw/imppat3/IMPPAT_PolyHerbalFormulations.tsv",
+      "bytes": 4929420,
+      "sha256": "9b814015ee9e368a7801d3f05114221795221645c01e1d9116e24c04cb0f7558",
+      "line_count": 13861,
+      "citation": "IMPPAT 3.0 Polyherbal Formulations (AFI only, 0 SFI entries; 5 September 2026 release; 2.0 paper: Vivek-Ananth et al., ACS Omega 8:9, 2023)"
+    },
+    "nci60_dpd_train": {
+      "source_url": "https://raw.githubusercontent.com/Magnushst/dpd-cancer/main/split_csvs/train.csv",
+      "local_path": "data/raw/nci60/dpd_cancer_train.csv",
+      "bytes": 2206336,
+      "sha256": "77d0be52ef17c6cce6e978252a73b5832a688129f3ebaa5ec60b95aec98ed411",
+      "line_count": 41443,
+      "citation": "DPD-Cancer NCI-60 Train Split \u2014 HDBSCAN clustering on UMAP projections of ECFP4 pairwise distances (Str\u00f8mme et al., arXiv:2603.26114, pp. 11-12)"
+    },
+    "nci60_dpd_val": {
+      "source_url": "https://raw.githubusercontent.com/Magnushst/dpd-cancer/main/split_csvs/val.csv",
+      "local_path": "data/raw/nci60/dpd_cancer_val.csv",
+      "bytes": 242952,
+      "sha256": "0e59250c33fc036875ecd4a4a900b2cf76288d0373c4d6acad69d082289e1850",
+      "line_count": 4587,
+      "citation": "DPD-Cancer NCI-60 Validation Split \u2014 HDBSCAN clustering on UMAP projections of ECFP4 pairwise distances (Str\u00f8mme et al., arXiv:2603.26114, pp. 11-12)"
+    },
+    "nci60_dpd_test": {
+      "source_url": "https://raw.githubusercontent.com/Magnushst/dpd-cancer/main/split_csvs/test.csv",
+      "local_path": "data/raw/nci60/dpd_cancer_test.csv",
+      "bytes": 260903,
+      "sha256": "a04ee893f4b79fd8cfcf1449e9413527134acf85bc2f938c9f24971c0a0c92c3",
+      "line_count": 4828,
+      "citation": "DPD-Cancer NCI-60 Hold-Out Test Split \u2014 HDBSCAN clustering on UMAP projections of ECFP4 pairwise distances (Str\u00f8mme et al., arXiv:2603.26114, pp. 11-12)"
+    },
+    "nci60_dpd_split_stats": {
+      "source_url": "https://raw.githubusercontent.com/Magnushst/dpd-cancer/main/supporting_info/split_statistics.csv",
+      "local_path": "data/raw/nci60/dpd_cancer_split_statistics.csv",
+      "bytes": 884,
+      "sha256": "aba2ff0b2f2050201eae06bf421f956e7f78ee516f7ff41d81a0066a8b903e42",
+      "line_count": 4,
+      "citation": "DPD-Cancer Partition Comparison Statistics: Random vs Butina vs UMAP-HDBSCAN (Str\u00f8mme et al., arXiv:2603.26114, Table 1)"
+    },
+    "nci60_cellminer_zscore": {
+      "source_url": "https://discover.nci.nih.gov/cellminer/download/processeddataset/DTP_NCI60_ZSCORE.zip",
+      "local_path": "data/raw/nci60/DTP_NCI60_ZSCORE.zip",
+      "bytes": 8982317,
+      "sha256": "cdd96b749f34e3b0d981b9b77f95887589aeaa2b6621eb558c011c0c27dd7dc6",
+      "line_count": null,
+      "citation": "NIH NCI CellMiner DTP NCI-60 Growth Inhibition Z-Score Matrix"
+    },
+    "cyp3a4_veith_csv": {
+      "source_url": "https://huggingface.co/datasets/scikit-fingerprints/TDC_cyp3a4_veith/resolve/main/tdc_cyp3a4_veith.csv",
+      "local_path": "data/raw/safety/tdc_cyp3a4_veith.csv",
+      "bytes": 613273,
+      "sha256": "f2b864d5969e895095d1e239d87b745e0fa0219db5ca2ee3eee817c8be8ca481",
+      "line_count": 12329,
+      "citation": "Veith et al., Nature Biotech 2009 / PubChem AID 1851 (N=12,328 CYP3A4 HTS)"
+    },
+    "cyp3a4_veith_splits": {
+      "source_url": "https://huggingface.co/datasets/scikit-fingerprints/TDC_cyp3a4_veith/resolve/main/tdc_cyp3a4_veith_splits.json",
+      "local_path": "data/raw/safety/tdc_cyp3a4_veith_splits.json",
+      "bytes": 75218,
+      "sha256": "392a5fd356ff9292ee5189cc2eba99c1eee8e4f61a0f3a759c47c46f1fb100d0",
+      "line_count": null,
+      "citation": "TDC Official Scaffold Split for CYP3A4_Veith"
+    },
+    "tox21_csv": {
+      "source_url": "https://huggingface.co/datasets/scikit-fingerprints/MoleculeNet_Tox21/resolve/main/tox21.csv",
+      "local_path": "data/raw/safety/tox21.csv",
+      "bytes": 458589,
+      "sha256": "0b0391b9a2d4a4a781731c0dc3875cd23ccbcc3b68ab90f1626af5b3c41e9d40",
+      "line_count": 7832,
+      "citation": "NIH NCATS Tox21 12-Assay Toxicology Panel (N=7,831)"
+    },
+    "tox21_splits": {
+      "source_url": "https://huggingface.co/datasets/scikit-fingerprints/MoleculeNet_Tox21/resolve/main/ogb_splits_tox21.json",
+      "local_path": "data/raw/safety/ogb_splits_tox21.json",
+      "bytes": 77252,
+      "sha256": "f407a6cbe5a086d40ad633b7f0c2b22f9efd4c4eb5f459b38d6c7deb4c0ec193",
+      "line_count": null,
+      "citation": "OGB Official Scaffold Split for Tox21"
+    },
+    "ames_csv": {
+      "source_url": "https://huggingface.co/datasets/scikit-fingerprints/TDC_ames/resolve/main/tdc_ames.csv",
+      "local_path": "data/raw/safety/tdc_ames.csv",
+      "bytes": 250619,
+      "sha256": "d193ade9b724ddf7d09ad707edcd6b46ffe1b51a8e7133cb0b99a6e030bbdae1",
+      "line_count": 7279,
+      "citation": "Hansen et al., J. Chem. Inf. Model. 2009 AMES Mutagenicity (N=7,278)"
+    },
+    "ames_splits": {
+      "source_url": "https://huggingface.co/datasets/scikit-fingerprints/TDC_ames/resolve/main/tdc_ames_splits.json",
+      "local_path": "data/raw/safety/tdc_ames_splits.json",
+      "bytes": 42590,
+      "sha256": "bf485e9ae77000487c43f86e7a169af8018058e78bfc8473340e8da6a1543938",
+      "line_count": null,
+      "citation": "TDC Official Scaffold Split for AMES"
+    },
+    "dili_csv": {
+      "source_url": "https://huggingface.co/datasets/scikit-fingerprints/TDC_dili/resolve/main/tdc_dili.csv",
+      "local_path": "data/raw/safety/tdc_dili.csv",
+      "bytes": 21562,
+      "sha256": "e21812a9ad38aae4d3d52a115481d9f0f77e56e4627279f7c8220aa9629b52af",
+      "line_count": 476,
+      "citation": "Xu et al., J. Chem. Inf. Model. 2015 FDA Drug-Induced Liver Injury (N=475)"
+    },
+    "dili_splits": {
+      "source_url": "https://huggingface.co/datasets/scikit-fingerprints/TDC_dili/resolve/main/tdc_dili_splits.json",
+      "local_path": "data/raw/safety/tdc_dili_splits.json",
+      "bytes": 2297,
+      "sha256": "c18a09826cecaf2d814acf0ab4aacac5ccf8d4983c92d126ba11d3f3b211891c",
+      "line_count": null,
+      "citation": "TDC Official Scaffold Split for DILI"
+    },
+    "herg_csv": {
+      "source_url": "https://huggingface.co/datasets/scikit-fingerprints/TDC_herg/resolve/main/tdc_herg.csv",
+      "local_path": "data/raw/safety/tdc_herg.csv",
+      "bytes": 36744,
+      "sha256": "5f7d7d88f2777da3c9d8f4bc087b79f80fdbecbd9e0ecb492375a54c7a2ef36e",
+      "line_count": 656,
+      "citation": "Wang et al., Mol. Pharm. 2016 hERG Cardiotoxicity (N=655)"
+    },
+    "herg_splits": {
+      "source_url": "https://huggingface.co/datasets/scikit-fingerprints/TDC_herg/resolve/main/tdc_herg_splits.json",
+      "local_path": "data/raw/safety/tdc_herg_splits.json",
+      "bytes": 3197,
+      "sha256": "5817b28a90e827bdd96bc29350a67159ad6d736132e754f140b66945315fce55",
+      "line_count": null,
+      "citation": "TDC Official Scaffold Split for hERG"
+    },
+    "npact_compounds": {
+      "source_url": "https://webs.iiitd.edu.in/raghava/npact",
+      "local_path": "data/raw/npact/npact_compounds.tsv",
+      "bytes": 762401,
+      "sha256": "a1bc7834207f48698b8c2084cfbdb6b4553ed97213e5029d335095aedc7e0254",
+      "line_count": 1506,
+      "citation": "Mangal et al., NAR 2013 NPACT Compound Master"
+    },
+    "npact_activities": {
+      "source_url": "https://webs.iiitd.edu.in/raghava/npact",
+      "local_path": "data/raw/npact/npact_activities.tsv",
+      "bytes": 408880,
+      "sha256": "c3f0a54869ea6bcccad098a6093f29cc861ae7fa6790322fdf8d349769132f30",
+      "line_count": 4987,
+      "citation": "Mangal et al., NAR 2013 NPACT Cell-Line Bioactivities"
+    },
+    "siddha_pubmed_counts": {
+      "source_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi",
+      "local_path": "data/raw/imppat3/Siddha_Plants_PubMed_Counts.tsv",
+      "bytes": 79527,
+      "sha256": "8f01335a6bc1f32c7544057176c0407d6f77a5cd0a4ddd0b3427e49991abfcf1",
+      "line_count": 1152,
+      "citation": "NCBI PubMed E-utilities Live Literature Counts per Siddha Species (rate-limited <=3 req/s; unresolved NULL; IMPPAT reference counts stored separately)"
+    },
+    "bioinformation_2026_siddha_review_pdf": {
+      "source_url": "https://www.bioinformation.net/022/973206300221582.pdf",
+      "local_path": "data/raw/external_validation/Balasubramani_2026_Bioinformation_88_Siddha_Formulations.pdf",
+      "bytes": 719860,
+      "sha256": "df92691ec07cc3dca5ca5fcf30397d9e4a7b817728877172be06e7c44a47eaaa",
+      "line_count": null,
+      "citation": "Balasubramani et al., Bioinformation 22(3):1582-1592 (2026), PMID 42145347"
+    },
+    "sfi_part1_pdf": {
+      "source_url": "https://archive.org/download/siddha-formulary-of-india-part-1/Siddha%20Formulary%20of%20India%20Part%201.pdf",
+      "source_tier": "Archive.org open archival scan (NOT an official Ministry of AYUSH / PCIM&H / .gov.in server)",
+      "local_path": "data/raw/sfi_part1/Siddha_Formulary_of_India_Part_1.pdf",
+      "bytes": 12899102,
+      "sha256": "76bf360a038d4811d95078a96f4ebd1e84a8f9891eadbc64bbbc14276d0d8496",
+      "line_count": null,
+      "library_verification_status": "Page-level verification against a physical library copy has not been performed.",
+      "citation": "Government of India, Ministry of Health and Family Welfare, Department of Health (1992), The Siddha Formulary of India, Part I, First Edition (284 pp.)"
+    },
+    "kegg_pathway_release_info": {
+      "source_url": "https://rest.kegg.jp/info/pathway",
+      "local_path": "data/raw/gene_sets/kegg/info_pathway.txt",
+      "bytes": 219,
+      "sha256": "37136d522cd842bcf137555d7b0504b2fc3c20ff0815ffd2a5bcf9f727206b28",
+      "version": "Last update 2026/12/25",
+      "access_date": "2026-12-27",
+      "citation": "Kanehisa Laboratories KEGG Pathway Database"
+    },
+    "kegg_hsa04064": {
+      "source_url": "https://rest.kegg.jp/get/hsa04064",
+      "local_path": "data/raw/gene_sets/kegg/hsa04064.txt",
+      "bytes": 23821,
+      "sha256": "9c29ea4607dd6eeb0c36693fd72dabb0704be6cae9cce4b2f4987e9979714cb6",
+      "version": "Last update 2026/12/25",
+      "access_date": "2026-12-27",
+      "citation": "KEGG Pathway hsa04064 (human hsa, REST API)"
+    },
+    "kegg_hsa04668": {
+      "source_url": "https://rest.kegg.jp/get/hsa04668",
+      "local_path": "data/raw/gene_sets/kegg/hsa04668.txt",
+      "bytes": 17036,
+      "sha256": "9d7c72a8e8ed8bc7dd2be28b7205e09719fa5a58bdd1804525b083c3816d3e78",
+      "version": "Last update 2026/12/25",
+      "access_date": "2026-12-27",
+      "citation": "KEGG Pathway hsa04668 (human hsa, REST API)"
+    },
+    "kegg_hsa04657": {
+      "source_url": "https://rest.kegg.jp/get/hsa04657",
+      "local_path": "data/raw/gene_sets/kegg/hsa04657.txt",
+      "bytes": 15151,
+      "sha256": "bae6d571e891a9ed9a5e2e032281887e115fa583e41e89bb35daff011099c7cb",
+      "version": "Last update 2026/12/25",
+      "access_date": "2026-12-27",
+      "citation": "KEGG Pathway hsa04657 (human hsa, REST API)"
+    },
+    "kegg_hsa04010": {
+      "source_url": "https://rest.kegg.jp/get/hsa04010",
+      "local_path": "data/raw/gene_sets/kegg/hsa04010.txt",
+      "bytes": 47719,
+      "sha256": "23af880cf7d25a40fa20dc80fc4ab0b4a7513844f62f7b4e8dd4fd891a524664",
+      "version": "Last update 2026/12/25",
+      "access_date": "2026-12-27",
+      "citation": "KEGG Pathway hsa04010 (human hsa, REST API)"
+    },
+    "kegg_hsa04750": {
+      "source_url": "https://rest.kegg.jp/get/hsa04750",
+      "local_path": "data/raw/gene_sets/kegg/hsa04750.txt",
+      "bytes": 21787,
+      "sha256": "e8029558a5c95935c4442534448c1e6ffa6af46a3a471fbc0995ea7925156630",
+      "version": "Last update 2026/12/25",
+      "access_date": "2026-12-27",
+      "citation": "KEGG Pathway hsa04750 (human hsa, REST API)"
+    },
+    "kegg_hsa04640": {
+      "source_url": "https://rest.kegg.jp/get/hsa04640",
+      "local_path": "data/raw/gene_sets/kegg/hsa04640.txt",
+      "bytes": 18883,
+      "sha256": "41e232b24079890ffae5eba6c664f6d997cf2a51baa2693f093612b8c7f90eb2",
+      "version": "Last update 2026/12/25",
+      "access_date": "2026-12-27",
+      "citation": "KEGG Pathway hsa04640 (human hsa, REST API)"
+    },
+    "kegg_hsa05200": {
+      "source_url": "https://rest.kegg.jp/get/hsa05200",
+      "local_path": "data/raw/gene_sets/kegg/hsa05200.txt",
+      "bytes": 110408,
+      "sha256": "ff836a0fc2422fed0ba354fd5913d70e64898b315dcce09470af0740fe82cf5d",
+      "version": "Last update 2026/12/25",
+      "access_date": "2026-12-27",
+      "citation": "KEGG Pathway hsa05200 (human hsa, REST API)"
+    },
+    "kegg_hsa04740": {
+      "source_url": "https://rest.kegg.jp/get/hsa04740",
+      "local_path": "data/raw/gene_sets/kegg/hsa04740.txt",
+      "bytes": 34028,
+      "sha256": "5d7befc8710c87edbd3286834fd604c74c2db62d1f1064b471da53bd2ee1f10b",
+      "version": "Last update 2026/12/25",
+      "access_date": "2026-12-27",
+      "citation": "KEGG Pathway hsa04740 (human hsa, REST API)"
+    },
+    "kegg_hsa04742": {
+      "source_url": "https://rest.kegg.jp/get/hsa04742",
+      "local_path": "data/raw/gene_sets/kegg/hsa04742.txt",
+      "bytes": 14599,
+      "sha256": "f7e06020333d13baec77155652a1b1e216fdc91cdfab5f6157c3ceda4af8e9eb",
+      "version": "Last update 2026/12/25",
+      "access_date": "2026-12-27",
+      "citation": "KEGG Pathway hsa04742 (human hsa, REST API)"
+    },
+    "kegg_hsa04744": {
+      "source_url": "https://rest.kegg.jp/get/hsa04744",
+      "local_path": "data/raw/gene_sets/kegg/hsa04744.txt",
+      "bytes": 7130,
+      "sha256": "3494f41493cf443c6fe12e707a7933541e160b7f7dc5fc9662c4779c4ff7a3ef",
+      "version": "Last update 2026/12/25",
+      "access_date": "2026-12-27",
+      "citation": "KEGG Pathway hsa04744 (human hsa, REST API)"
+    },
+    "kegg_hsa04710": {
+      "source_url": "https://rest.kegg.jp/get/hsa04710",
+      "local_path": "data/raw/gene_sets/kegg/hsa04710.txt",
+      "bytes": 5760,
+      "sha256": "80197d67ac02e71c592db1f3ab0452bd374b102621eabcfc2271df72f04d512e",
+      "version": "Last update 2026/12/25",
+      "access_date": "2026-12-27",
+      "citation": "KEGG Pathway hsa04710 (human hsa, REST API)"
+    },
+    "kegg_hsa04973": {
+      "source_url": "https://rest.kegg.jp/get/hsa04973",
+      "local_path": "data/raw/gene_sets/kegg/hsa04973.txt",
+      "bytes": 11152,
+      "sha256": "d0379789470bc8d8ca3abaeeeab512a57d6c9680eb9d41fd9e7d2c2850a54b26",
+      "version": "Last update 2026/12/25",
+      "access_date": "2026-12-27",
+      "citation": "KEGG Pathway hsa04973 (human hsa, REST API)"
+    },
+    "kegg_hsa04974": {
+      "source_url": "https://rest.kegg.jp/get/hsa04974",
+      "local_path": "data/raw/gene_sets/kegg/hsa04974.txt",
+      "bytes": 16252,
+      "sha256": "96aecfb23a76427b28ca27233ef5321b1760c7baf4d0e84fb3aed26b9fd8e025",
+      "version": "Last update 2026/12/25",
+      "access_date": "2026-12-27",
+      "citation": "KEGG Pathway hsa04974 (human hsa, REST API)"
+    },
+    "kegg_hsa04260": {
+      "source_url": "https://rest.kegg.jp/get/hsa04260",
+      "local_path": "data/raw/gene_sets/kegg/hsa04260.txt",
+      "bytes": 16058,
+      "sha256": "441cc34c5acfb17f47ac8432873f016304758e92c7e3dcc13851762d1bcdc6f0",
+      "version": "Last update 2026/12/25",
+      "access_date": "2026-12-27",
+      "citation": "KEGG Pathway hsa04260 (human hsa, REST API)"
+    },
+    "kegg_hsa04960": {
+      "source_url": "https://rest.kegg.jp/get/hsa04960",
+      "local_path": "data/raw/gene_sets/kegg/hsa04960.txt",
+      "bytes": 9450,
+      "sha256": "4e9125e94cdeadff1c92f1314e6b6d1aebaa65d69607d0065bdb3933b67435fb",
+      "version": "Last update 2026/12/25",
+      "access_date": "2026-12-27",
+      "citation": "KEGG Pathway hsa04960 (human hsa, REST API)"
+    },
+    "quickgo_annotation_release": {
+      "source_url": "https://www.ebi.ac.uk/QuickGO/services/annotation/about",
+      "local_path": "data/raw/gene_sets/go/quickgo_about.json",
+      "bytes": 47,
+      "sha256": "fd99bf841fe96e7086c823ee8c78fdfa35db4b6318aa3985380e000349b10908",
+      "version": "2026-07-28 10:08",
+      "access_date": "2026-12-27",
+      "citation": "EMBL-EBI QuickGO Human Swiss-Prot Annotations (NCBITaxon:9606)"
+    },
+    "quickgo_GO_0006954_human": {
+      "source_url": "https://www.ebi.ac.uk/QuickGO/services/annotation/downloadSearch?goId=GO:0006954&taxonId=9606&geneProductType=protein&geneProductSubset=Swiss-Prot&downloadLimit=50000",
+      "local_path": "data/raw/gene_sets/go/GO_0006954_quickgo_human.tsv",
+      "bytes": 209093,
+      "sha256": "0dff30261c6055a4b8353577743070fb432cbb253952cc3d2e6b88ef4d54f078",
+      "version": "QuickGO annotation timestamp 2026-07-28 10:08",
+      "access_date": "2026-12-27",
+      "citation": "EMBL-EBI QuickGO GO:0006954 human Swiss-Prot closure annotations"
+    },
+    "quickgo_GO_0006979_human": {
+      "source_url": "https://www.ebi.ac.uk/QuickGO/services/annotation/downloadSearch?goId=GO:0006979&taxonId=9606&geneProductType=protein&geneProductSubset=Swiss-Prot&downloadLimit=50000",
+      "local_path": "data/raw/gene_sets/go/GO_0006979_quickgo_human.tsv",
+      "bytes": 86455,
+      "sha256": "dbef1ba84d2f2bf037f99314e1efbcdc31c00ebaeac50fecc353c5c5974fd662",
+      "version": "QuickGO annotation timestamp 2026-07-28 10:08",
+      "access_date": "2026-12-27",
+      "citation": "EMBL-EBI QuickGO GO:0006979 human Swiss-Prot closure annotations"
+    },
+    "quickgo_GO_0001935_human": {
+      "source_url": "https://www.ebi.ac.uk/QuickGO/services/annotation/downloadSearch?goId=GO:0001935&taxonId=9606&geneProductType=protein&geneProductSubset=Swiss-Prot&downloadLimit=50000",
+      "local_path": "data/raw/gene_sets/go/GO_0001935_quickgo_human.tsv",
+      "bytes": 24989,
+      "sha256": "9be6aba8915e966f03cf6ade22b7d809a29f60079a7c97d045edeccc67197b22",
+      "version": "QuickGO annotation timestamp 2026-07-28 10:08",
+      "access_date": "2026-12-27",
+      "citation": "EMBL-EBI QuickGO GO:0001935 human Swiss-Prot closure annotations"
+    },
+    "quickgo_GO_0030097_human": {
+      "source_url": "https://www.ebi.ac.uk/QuickGO/services/annotation/downloadSearch?goId=GO:0030097&taxonId=9606&geneProductType=protein&geneProductSubset=Swiss-Prot&downloadLimit=50000",
+      "local_path": "data/raw/gene_sets/go/GO_0030097_quickgo_human.tsv",
+      "bytes": 210869,
+      "sha256": "a609f0b502cd747835ab65f86ec4e6c8482fad3bbb38b457a6eeb26711e1998b",
+      "version": "QuickGO annotation timestamp 2026-07-28 10:08",
+      "access_date": "2026-12-27",
+      "citation": "EMBL-EBI QuickGO GO:0030097 human Swiss-Prot closure annotations"
+    },
+    "quickgo_GO_0007601_human": {
+      "source_url": "https://www.ebi.ac.uk/QuickGO/services/annotation/downloadSearch?goId=GO:0007601&taxonId=9606&geneProductType=protein&geneProductSubset=Swiss-Prot&downloadLimit=50000",
+      "local_path": "data/raw/gene_sets/go/GO_0007601_quickgo_human.tsv",
+      "bytes": 30156,
+      "sha256": "11ee77255ba343cc8d9fdbaf4f3d24f772d8f7259ce328288671a06fe3172631",
+      "version": "QuickGO annotation timestamp 2026-07-28 10:08",
+      "access_date": "2026-12-27",
+      "citation": "EMBL-EBI QuickGO GO:0007601 human Swiss-Prot closure annotations"
+    },
+    "quickgo_GO_0007605_human": {
+      "source_url": "https://www.ebi.ac.uk/QuickGO/services/annotation/downloadSearch?goId=GO:0007605&taxonId=9606&geneProductType=protein&geneProductSubset=Swiss-Prot&downloadLimit=50000",
+      "local_path": "data/raw/gene_sets/go/GO_0007605_quickgo_human.tsv",
+      "bytes": 23731,
+      "sha256": "a10926ec205a079c721e29834d1374bf6c832fe5c599858bf8782f0aca465649",
+      "version": "QuickGO annotation timestamp 2026-07-28 10:08",
+      "access_date": "2026-12-27",
+      "citation": "EMBL-EBI QuickGO GO:0007605 human Swiss-Prot closure annotations"
+    },
+    "quickgo_GO_0007608_human": {
+      "source_url": "https://www.ebi.ac.uk/QuickGO/services/annotation/downloadSearch?goId=GO:0007608&taxonId=9606&geneProductType=protein&geneProductSubset=Swiss-Prot&downloadLimit=50000",
+      "local_path": "data/raw/gene_sets/go/GO_0007608_quickgo_human.tsv",
+      "bytes": 222646,
+      "sha256": "49428d7ce101f7c393fe430b7963316afd7e8a3710e7714efed6fad866d3a73b",
+      "version": "QuickGO annotation timestamp 2026-07-28 10:08",
+      "access_date": "2026-12-27",
+      "citation": "EMBL-EBI QuickGO GO:0007608 human Swiss-Prot closure annotations"
+    },
+    "quickgo_GO_0007623_human": {
+      "source_url": "https://www.ebi.ac.uk/QuickGO/services/annotation/downloadSearch?goId=GO:0007623&taxonId=9606&geneProductType=protein&geneProductSubset=Swiss-Prot&downloadLimit=50000",
+      "local_path": "data/raw/gene_sets/go/GO_0007623_quickgo_human.tsv",
+      "bytes": 70741,
+      "sha256": "d15771bde3b6ea99fd9d410085f8b5165bba6825c390057551caa5fe406deece",
+      "version": "QuickGO annotation timestamp 2026-07-28 10:08",
+      "access_date": "2026-12-27",
+      "citation": "EMBL-EBI QuickGO GO:0007623 human Swiss-Prot closure annotations"
+    },
+    "consort_herbal_pubmed_16520478": {
+      "source_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=16520478,17070425&retmode=xml",
+      "local_path": "raw/standards/pubmed_16520478_17070425.xml",
+      "bytes": 13270,
+      "sha256": "a2062bda0a1d8c3eb46d2f7d2df77a6d93c63ad367e6c8c838bfb950f6b0b7f9",
+      "access_date": "2026-12-27",
+      "citation": "Gagnier et al., Ann Intern Med 2006;144(5):364-367 (PMID 16520478) PubMed XML"
+    },
+    "consort_herbal_pmc4310614_table1": {
+      "source_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC4310614&retmode=xml",
+      "local_path": "raw/standards/pmc_gagnier_efetch.xml",
+      "bytes": 221585,
+      "sha256": "91170805fc9db3900e0aa3f12c5abb8291c298e9fc36145400c94b6cab001709",
+      "access_date": "2026-12-27",
+      "citation": "Open-Access PMC4310614 (PMID 25633206) reproducing Gagnier 2006 Item 4A-4F 16 sub-items verbatim"
+    },
+    "consort_herbal_pmc6304613_tables": {
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6304613/fullTextXML",
+      "local_path": "raw/standards/PMC6304613_consort_herbal_table.xml",
+      "bytes": 160992,
+      "sha256": "f59976900220babd8adba8bd1b6f184b2723ab8bfd99b5018c2e53334caa0189",
+      "access_date": "2026-12-27",
+      "citation": "Open-Access PMC6304613 (PMID 30622597) Table 4 & Table 5 CONSORT Herbal 4A-4F headers"
+    }
+  },
+  "golden_path_updated_at_utc": "2026-12-27T10:01:44.292715+00:00"
+}

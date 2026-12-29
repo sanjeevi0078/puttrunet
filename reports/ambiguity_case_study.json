@@ -1,0 +1,411 @@
+{
+  "provenance": "COMPUTED",
+  "generated_at_utc": "2026-12-27T11:44:06.516320+00:00",
+  "kungiliyam_3_1": {
+    "sfi_appendix_entries": [
+      {
+        "sl_no": "250",
+        "tamil_name": "Pinaikkan kufikiliyam",
+        "tamil_script": "",
+        "tamil_aliases": "",
+        "origin_category": "plant",
+        "scientific_name": "Pistacia lentiscus",
+        "clinical_name": "",
+        "authority_source": "Parsed_SFI_Part1_Table",
+        "extraction_method": "tesseract_450dpi_psm6",
+        "source_file": "Siddha_Formulary_of_India_Part_1.pdf",
+        "source_page": "220",
+        "provenance": "PRIMARY_SOURCE_VERIFIED"
+      },
+      {
+        "sl_no": "298",
+        "tamil_name": "Venkunkiliyam",
+        "tamil_script": "",
+        "tamil_aliases": "",
+        "origin_category": "plant",
+        "scientific_name": "Shorea robusta",
+        "clinical_name": "",
+        "authority_source": "Parsed_SFI_Part1_Table",
+        "extraction_method": "tesseract_450dpi_psm6",
+        "source_file": "Siddha_Formulary_of_India_Part_1.pdf",
+        "source_page": "222",
+        "provenance": "PRIMARY_SOURCE_VERIFIED"
+      }
+    ],
+    "sfi_formulations_mentioning_or_containing": [
+      {
+        "formulation_id": "SFIVOL1_P0041_001",
+        "canonical_name": "KUNKILIYA PARPAM",
+        "source_page": 41,
+        "dosage_category": "Parpam",
+        "indications_verbatim": "Important Therapeutic Usage : Nir ericcal, Nirkkattu, Piram\u00e9kam, Vettai. . Note: , In practice, kunkiliyam is heated in water of . Tlanir directly in a vessel. The recovery and remelting are repeated nine times. The product \u00b0 finally recovered is powdered."
+      },
+      {
+        "formulation_id": "SFIVOL1_P0120_003",
+        "canonical_name": "CUKKUT .TAILAM",
+        "source_page": 120,
+        "dosage_category": "Tailam",
+        "indications_verbatim": ". Important therapeutic usage : 1. For massage in Evartta vatam. * 2. For use as nasal drops in Talai noy and pinacam. ne 3, For gargling/month wash in Pal vayu and Pallarranai. 4. For use as Ear dreps in Cevik kuttal. 5. For use as bath oil in Kdlai accumulated in chest and kural kammal. 6. In Cird rdkam, the tailam is poured in a thin leather bag with a small perferation and kept . on the head."
+      },
+      {
+        "formulation_id": "SFIVOL1_P0124_003",
+        "canonical_name": "KUNTARIKA TAILAM oye",
+        "source_page": 124,
+        "dosage_category": "Tailam",
+        "indications_verbatim": "Important therapeutic usage Ie For external use only in cases of, Vikkam, Ee Vata vali and Tapitam me"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0137_002",
+        "canonical_name": "NELLIKKAI ILAKAM",
+        "source_page": 137,
+        "dosage_category": "Ilakam",
+        "indications_verbatim": "Therapeutic usage text unclear in scan; see verified SFI page"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0158_002",
+        "canonical_name": "KUNKILIYA VENNEY",
+        "source_page": 158,
+        "dosage_category": "Venney",
+        "indications_verbatim": "- Tmportant Therapeutic Usage: oe Given internally in cases of M\u00e9ka vellai, Nirk- - kafippu, Ufkantkai, Vayiryu Ericcal, Muka eriva and Kai-kal kantal. Applied externally in cases of Ticcutta puns pun, and Koppulam. MULARY OF . INDIA . He"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0182_004",
+        "canonical_name": "OTTU-ERUVAI",
+        "source_page": 182,
+        "dosage_category": "Pura Maruntukal",
+        "indications_verbatim": "Important Therapeutic Usage: For external use, as plaster-in cases of Pun. ie"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0182_005",
+        "canonical_name": "PACCAI ERUVAT E",
+        "source_page": 182,
+        "dosage_category": "Pura Maruntukal",
+        "indications_verbatim": "Important Therapeutic Usage : \u00b0 ie For external application in Unvalarum Katt! 63 ie and Pun. \" i * 'THE SLODHA FO! A tt"
+      }
+    ],
+    "extracted_ingredient_edges": [
+      {
+        "formulation_id": "SFIVOL1_P0041_001",
+        "canonical_name": "KUNKILIYA PARPAM",
+        "formulation_page": 41,
+        "dosage_category": "Parpam",
+        "tamil_name_query": "Venkunkiliyam",
+        "ingredient_page": 41,
+        "resolution_tier": "RESOLVED",
+        "resolved_scientific_name": "Shorea robusta",
+        "authority_source": "Parsed_SFI_Part1_Table",
+        "authority_source_page": 222,
+        "resolver_collision_flag": false,
+        "collision_mechanism": ""
+      },
+      {
+        "formulation_id": "SFIVOL1_P0120_003",
+        "canonical_name": "CUKKUT .TAILAM",
+        "formulation_page": 120,
+        "dosage_category": "Tailam",
+        "tamil_name_query": "Vellai kufkiliyam",
+        "ingredient_page": 120,
+        "resolution_tier": "UNRESOLVED",
+        "resolved_scientific_name": null,
+        "authority_source": "Unresolved",
+        "authority_source_page": null,
+        "resolver_collision_flag": false,
+        "collision_mechanism": ""
+      },
+      {
+        "formulation_id": "SFIVOL1_P0124_003",
+        "canonical_name": "KUNTARIKA TAILAM oye",
+        "formulation_page": 124,
+        "dosage_category": "Tailam",
+        "tamil_name_query": "Pinaikkan kuakiliyam",
+        "ingredient_page": 124,
+        "resolution_tier": "RESOLVED",
+        "resolved_scientific_name": "Pistacia lentiscus",
+        "authority_source": "Parsed_SFI_Part1_Table",
+        "authority_source_page": 220,
+        "resolver_collision_flag": false,
+        "collision_mechanism": ""
+      },
+      {
+        "formulation_id": "SFIVOL1_P0137_002",
+        "canonical_name": "NELLIKKAI ILAKAM",
+        "formulation_page": 137,
+        "dosage_category": "Ilakam",
+        "tamil_name_query": "Venkunkiliyam",
+        "ingredient_page": 137,
+        "resolution_tier": "RESOLVED",
+        "resolved_scientific_name": "Shorea robusta",
+        "authority_source": "Parsed_SFI_Part1_Table",
+        "authority_source_page": 222,
+        "resolver_collision_flag": false,
+        "collision_mechanism": ""
+      },
+      {
+        "formulation_id": "SFIVOL1_P0158_002",
+        "canonical_name": "KUNKILIYA VENNEY",
+        "formulation_page": 158,
+        "dosage_category": "Venney",
+        "tamil_name_query": "Vellaik kuakiliyam",
+        "ingredient_page": 158,
+        "resolution_tier": "UNRESOLVED",
+        "resolved_scientific_name": null,
+        "authority_source": "Unresolved",
+        "authority_source_page": null,
+        "resolver_collision_flag": false,
+        "collision_mechanism": ""
+      },
+      {
+        "formulation_id": "SFIVOL1_P0182_004",
+        "canonical_name": "OTTU-ERUVAI",
+        "formulation_page": 182,
+        "dosage_category": "Pura Maruntukal",
+        "tamil_name_query": "Venkuikiliyam",
+        "ingredient_page": 182,
+        "resolution_tier": "RESOLVED",
+        "resolved_scientific_name": "Shorea robusta",
+        "authority_source": "Parsed_SFI_Part1_Table",
+        "authority_source_page": 222,
+        "resolver_collision_flag": false,
+        "collision_mechanism": ""
+      },
+      {
+        "formulation_id": "SFIVOL1_P0182_005",
+        "canonical_name": "PACCAI ERUVAT E",
+        "formulation_page": 182,
+        "dosage_category": "Pura Maruntukal",
+        "tamil_name_query": "Venkuikiliyam",
+        "ingredient_page": 182,
+        "resolution_tier": "RESOLVED",
+        "resolved_scientific_name": "Shorea robusta",
+        "authority_source": "Parsed_SFI_Part1_Table",
+        "authority_source_page": 222,
+        "resolver_collision_flag": false,
+        "collision_mechanism": ""
+      }
+    ],
+    "spelling_variants_extracted": [
+      "Pinaikkan kuakiliyam",
+      "Vellai kufkiliyam",
+      "Vellaik kuakiliyam",
+      "Venkuikiliyam",
+      "Venkunkiliyam"
+    ],
+    "printed_botanical_names_in_sfi_appendix": [
+      "Pistacia lentiscus",
+      "Shorea robusta"
+    ],
+    "vellai_prefix_cucumis_collisions_corpus_wide": []
+  },
+  "karuncirakam_and_all_ambiguous_3_2": {
+    "appendix_multi_species_entries": [
+      {
+        "sl_no": "119",
+        "tamil_name": "Karu\u00f1c\u012brakam",
+        "tamil_script": "",
+        "tamil_aliases": "",
+        "origin_category": "plant",
+        "scientific_name": "Nigella sativa|Carum carvi",
+        "clinical_name": "",
+        "authority_source": "Parsed_SFI_Part1_Table",
+        "extraction_method": "visual_page_image_transcription",
+        "source_file": "Siddha_Formulary_of_India_Part_1.pdf",
+        "source_page": "215",
+        "provenance": "PRIMARY_SOURCE_VERIFIED"
+      }
+    ],
+    "all_ambiguous_ingredient_edges": [
+      {
+        "formulation_id": "SFIVOL1_P0079_001",
+        "canonical_name": "VISAK KULAMPU (KARUNKULAMPU)",
+        "dosage_category": "Kulampu",
+        "tamil_name_query": "Karuficirakam",
+        "ingredient_page": 79,
+        "resolution_tier": "AMBIGUOUS",
+        "primary_mapped_species": "Carum carvi",
+        "candidate_species": [
+          "Carum carvi",
+          "Nigella sativa"
+        ],
+        "authority_page": 215
+      },
+      {
+        "formulation_id": "SFIVOL1_P0085_001",
+        "canonical_name": "ITI VALLATI",
+        "dosage_category": "Meluku",
+        "tamil_name_query": "Karuficirakam",
+        "ingredient_page": 85,
+        "resolution_tier": "AMBIGUOUS",
+        "primary_mapped_species": "Carum carvi",
+        "candidate_species": [
+          "Carum carvi",
+          "Nigella sativa"
+        ],
+        "authority_page": 215
+      },
+      {
+        "formulation_id": "SFIVOL1_P0086_003",
+        "canonical_name": "NANTI MELUKU (NANTI MAI)",
+        "dosage_category": "Meluku",
+        "tamil_name_query": "Karuficirakam",
+        "ingredient_page": 86,
+        "resolution_tier": "AMBIGUOUS",
+        "primary_mapped_species": "Carum carvi",
+        "candidate_species": [
+          "Carum carvi",
+          "Nigella sativa"
+        ],
+        "authority_page": 215
+      },
+      {
+        "formulation_id": "SFIVOL1_P0118_002",
+        "canonical_name": "ARAKKUT TALLAM",
+        "dosage_category": "Tailam",
+        "tamil_name_query": "Karuficirakam",
+        "ingredient_page": 118,
+        "resolution_tier": "AMBIGUOUS",
+        "primary_mapped_species": "Carum carvi",
+        "candidate_species": [
+          "Carum carvi",
+          "Nigella sativa"
+        ],
+        "authority_page": 215
+      },
+      {
+        "formulation_id": "SFIVOL1_P0125_001",
+        "canonical_name": "MANTA ENNEY (NO. 2)",
+        "dosage_category": "Tailam",
+        "tamil_name_query": "Karuficirakam",
+        "ingredient_page": 125,
+        "resolution_tier": "AMBIGUOUS",
+        "primary_mapped_species": "Carum carvi",
+        "candidate_species": [
+          "Carum carvi",
+          "Nigella sativa"
+        ],
+        "authority_page": 215
+      },
+      {
+        "formulation_id": "SFIVOL1_P0136_003",
+        "canonical_name": "MAKA VALLATI ILAKAM",
+        "dosage_category": "Ilakam",
+        "tamil_name_query": "Karuficirakam",
+        "ingredient_page": 136,
+        "resolution_tier": "AMBIGUOUS",
+        "primary_mapped_species": "Carum carvi",
+        "candidate_species": [
+          "Carum carvi",
+          "Nigella sativa"
+        ],
+        "authority_page": 215
+      },
+      {
+        "formulation_id": "SFIVOL1_P0142_003",
+        "canonical_name": "PARANKIP PATTAI IRACAYANAM",
+        "dosage_category": "Iracayanam",
+        "tamil_name_query": "Karuficirakam",
+        "ingredient_page": 143,
+        "resolution_tier": "AMBIGUOUS",
+        "primary_mapped_species": "Carum carvi",
+        "candidate_species": [
+          "Carum carvi",
+          "Nigella sativa"
+        ],
+        "authority_page": 215
+      },
+      {
+        "formulation_id": "SFIVOL1_P0168_002",
+        "canonical_name": "ATTATIC CURANAM",
+        "dosage_category": "Curanam",
+        "tamil_name_query": "Karuficirakam a",
+        "ingredient_page": 168,
+        "resolution_tier": "AMBIGUOUS",
+        "primary_mapped_species": "Carum carvi",
+        "candidate_species": [
+          "Carum carvi",
+          "Nigella sativa"
+        ],
+        "authority_page": 215
+      },
+      {
+        "formulation_id": "SFIVOL1_P0171_002",
+        "canonical_name": "TALICATIC .CORANAM",
+        "dosage_category": "Curanam",
+        "tamil_name_query": "Karuficirakam",
+        "ingredient_page": 171,
+        "resolution_tier": "AMBIGUOUS",
+        "primary_mapped_species": "Carum carvi",
+        "candidate_species": [
+          "Carum carvi",
+          "Nigella sativa"
+        ],
+        "authority_page": 215
+      }
+    ],
+    "n_ambiguous_edges": 9,
+    "n_distinct_ambiguous_names_in_appendix": 1,
+    "karuncirakam_ocr_variant_unresolved_edges": [
+      {
+        "formulation_id": "SFIVOL1_P0076_001",
+        "canonical_name": "AKASTIYAR KULAMPU",
+        "tamil_name_query": "Karuificirakam",
+        "ingredient_page": 76,
+        "resolution_tier": "UNRESOLVED"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0084_002",
+        "canonical_name": "IRACAKANTI MELUKU",
+        "tamil_name_query": "Karufictrakam _",
+        "ingredient_page": 84,
+        "resolution_tier": "UNRESOLVED"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0120_001",
+        "canonical_name": "CEFTATE ENNEY",
+        "tamil_name_query": "Karufictrakam",
+        "ingredient_page": 120,
+        "resolution_tier": "UNRESOLVED"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0124_001",
+        "canonical_name": "KARUTAN KILANKENNEY",
+        "tamil_name_query": "Karufictrakam",
+        "ingredient_page": 124,
+        "resolution_tier": "UNRESOLVED"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0124_004",
+        "canonical_name": "MANTA ENNEY (No.1) L",
+        "tamil_name_query": "Karufictrakam",
+        "ingredient_page": 124,
+        "resolution_tier": "UNRESOLVED"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0134_001",
+        "canonical_name": "CARAPUNKA VILVATI ILAKAM",
+        "tamil_name_query": "Karufictrakam",
+        "ingredient_page": 134,
+        "resolution_tier": "UNRESOLVED"
+      }
+    ]
+  },
+  "corpus_ambiguity_exposure_3_3": {
+    "n_formulations_total": 247,
+    "n_mentions_total": 2197,
+    "n_formulations_with_at_least_one_ambiguous": 9,
+    "pct_formulations_with_ambiguous": 3.64,
+    "n_formulations_with_at_least_one_unresolved_all_origins": 237,
+    "n_formulations_with_at_least_one_ambiguous_or_unresolved_all": 237,
+    "pct_formulations_exposed_all_origins": 95.95,
+    "n_formulations_with_ambiguous_or_botanical_unresolved": 220,
+    "pct_formulations_exposed_botanical_only": 89.07,
+    "mentions_ambiguous": 9,
+    "mentions_unresolved_all_origins": 1206,
+    "mentions_ambiguous_or_unresolved_all": 1215,
+    "pct_mentions_exposed_all_origins": 55.3,
+    "mentions_unresolved_botanical_only": 782,
+    "mentions_ambiguous_or_unresolved_botanical_only": 791,
+    "pct_mentions_exposed_botanical_only_over_2197": 36.0,
+    "botanical_eligible_mentions_denominator": 1773,
+    "pct_mentions_exposed_botanical_only_over_bot_eligible": 44.61
+  }
+}

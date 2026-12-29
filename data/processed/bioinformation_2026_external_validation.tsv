@@ -1,0 +1,88 @@
+table	evidence	cancer	siddha_term	formulation_verbatim	canonical_name	dosage_class	comp_type	model	assay	ic50_raw	ic50_ug_ml	tox_studied	ref	provenance
+Table 1	in_vitro	Cervical	Yoni Puttru	Kukkiladhi chooranam	Kukkiladhi Chooranam	Chooranam	herbal	HeLa	MTT	133.169 ug/mL	133.169	False	[20]	PRIMARY_SOURCE_VERIFIED
+Table 1	in_vitro	Cervical	Yoni Puttru	Sathakuppai Chooranam	Sathakuppai Chooranam	Chooranam	herbal	HeLa	MTT	141.8 +/- 7.386 ug/mL	141.8	True	[21,22]	PRIMARY_SOURCE_VERIFIED
+Table 1	in_vitro	Cervical	Yoni Puttru	Sorgamara Ilai Chooranam	Sorgamara Ilai Chooranam	Chooranam	herbal	HeLa	MTT	Approx 100 ug/mL	100.0	True	[23,24]	PRIMARY_SOURCE_VERIFIED
+Table 1	in_vitro	Cervical	Yoni Puttru	Thiriphala Chooranam	Thiriphala Chooranam	Chooranam	herbal	HeLa	MTT, CCK-8, ELISA, Flow Cytometry, Western Blot	95.56 +/- 8.94 ug/mL	95.56	True	[25,26]	PRIMARY_SOURCE_VERIFIED
+Table 1	in_vitro	Endometrial	Yoni Puttru	Thiriphala Chooranam	Thiriphala Chooranam	Chooranam	herbal	HEC-1-B	MTT, CCK-8, ELISA, Flow Cytometry, Western Blot	101.23 +/- 7.76 ug/mL	101.23	True	[25,26]	PRIMARY_SOURCE_VERIFIED
+Table 1	in_vitro	Cervical	Yoni Puttru	Vallarai Nei	Vallarai Nei	Nei	herbal	HeLa	MTT	51.6 ug/mL	51.6	False	[27]	PRIMARY_SOURCE_VERIFIED
+Table 1	in_vitro	Cervical	Yoni Puttru	Vallarai Nei with rasa parpam	Vallarai Nei + Rasa Parpam	Nei + Parpam	herbomineral	HeLa	MTT, AO/EtBr	12.44% viability		False	[28]	PRIMARY_SOURCE_VERIFIED
+Table 1	in_vitro	Cervical	Yoni Puttru	Karanthai leghiyam	Karanthai Leghiyam	Legiyam	herbal	HeLa	MTT	104.90 ug/mL	104.9	False	[29]	PRIMARY_SOURCE_VERIFIED
+Table 1	in_vitro	Cervical	Yoni Puttru	Parangi rasayanam	Parangi Rasayanam	Rasayanam	herbal	HeLa	SRB, MTT	75.98 ug/mL	75.98	True	[30,31]	PRIMARY_SOURCE_VERIFIED
+Table 1	in_vitro	Cervical	Yoni Puttru	Muthu Chendooram	Muthu Chendooram	Chendooram	mineral_animal	HeLa	MTT, Flow Cytometry	66.7653 ug/mL	66.7653	False	[32]	PRIMARY_SOURCE_VERIFIED
+Table 1	in_vitro	Cervical	Yoni Puttru	Pancha pasana Chendooram	Pancha Pasana Chendooram	Chendooram	herbomineral	HeLa	MTT, AO/EtBr, RT-PCR	63.91 ug/mL	63.91	False	[33]	PRIMARY_SOURCE_VERIFIED
+Table 1	in_vitro	Cervical	Yoni Puttru	Panchapadana Chendooram	Pancha Pasana Chendooram	Chendooram	herbomineral	HeLa	MTT	276.1 +/- 22.12 ug/mL	276.1	False	[34]	PRIMARY_SOURCE_VERIFIED
+Table 1	in_vitro	Cervical	Yoni Puttru	Gowri Chindamani Chendooram	Gowri Chindamani Chendooram	Chendooram	herbomineral	HeLa	MTT	31.2 ug/mL	31.2	True	[35-37]	PRIMARY_SOURCE_VERIFIED
+Table 1	in_vitro	Cervical	Yoni Puttru	Thambirakattu Chenduram	Thambirakattu Chenduram	Chendooram	herbomineral	HeLa	MTT	73.35 ug/mL	73.35	True	[38]	PRIMARY_SOURCE_VERIFIED
+Table 1	in_vitro	Cervical	Yoni Puttru	Nandhi Mezhugu	Nandhi Mezhugu	Mezhugu	herbomineral	HeLa	MTT, Flow Cytometry	139.7 +/- 13.87 ug/mL	139.7	True	[39,40]	PRIMARY_SOURCE_VERIFIED
+Table 1	in_vitro	Cervical	Yoni Puttru	Chitra pallathi mezhugu	Chitra Pallathi Mezhugu	Mezhugu	herbal	HeLa	MTT	30.127 ug/mL	30.127	False	[41]	PRIMARY_SOURCE_VERIFIED
+Table 1	in_vitro	Cervical	Yoni Puttru	Vithu Rasa Mezhugu	Vithu Rasa Mezhugu	Mezhugu	herbomineral	HeLa	MTT, AO/EtBr	109.9 ug/mL	109.9	False	[42]	PRIMARY_SOURCE_VERIFIED
+Table 1	in_vitro	Cervical	Yoni Puttru	Chloroform Extract of Rasagendhi Mezhugu	Rasagendhi Mezhugu	Mezhugu	herbomineral	ME-180	MTT, Hoechst, Comet, Annexin V	40.3 +/- 4.1 ug/mL (CHCl3); 324-448 ug/mL other fractions	40.3	True	[43,44]	PRIMARY_SOURCE_VERIFIED
+Table 1	in_vitro	Cervical	Yoni Puttru	Rasa Parpam	Rasa Parpam	Parpam	herbomineral	HeLa	MTT	139.35 +/- 5.863 ug/mL	139.35	True	[45]	PRIMARY_SOURCE_VERIFIED
+Table 1	in_vitro	Cervical	Yoni Puttru	Thanga Uram	Thanga Uram	Parpam	herbomineral	HeLa	MTT, Annexin V	145.89 ug/mL	145.89	True	[46,47]	PRIMARY_SOURCE_VERIFIED
+Table 1	in_vitro	Cervical	Yoni Puttru	Chitramoola Kuligai	Chitramoola Kuligai	Kuligai	herbal	HeLa	MTT	83 ug/mL	83.0	False	[48]	PRIMARY_SOURCE_VERIFIED
+Table 1	in_vitro	Cervical	Yoni Puttru	RasaKarpoora kuligai	Rasakarpoora Kuligai	Kuligai	herbomineral	HeLa	MTT, Flow Cytometry, Gene Expression	56.06 ug/mL	56.06	False	[49]	PRIMARY_SOURCE_VERIFIED
+Table 1	in_vitro	Cervical	Yoni Puttru	Kalingathy Kadugu	Kalingathy Kadugu	Kadugu	herbomineral	HeLa	MTT	41.59 ug/mL	41.59	False	[50]	PRIMARY_SOURCE_VERIFIED
+Table 1	in_vitro	Cervical	Yoni Puttru	Serankottai Nei	Serankottai Nei	Nei	herbal	SiHa	Cytotoxicity	Reported active [51]		True	[51,52]	PRIMARY_SOURCE_VERIFIED
+Table 1	in_vitro	Cervical	Yoni Puttru	Chloroform Extract of Rasagendhi Mezhugu (SiHa)	Rasagendhi Mezhugu	Mezhugu	herbomineral	SiHa	MTT, Comet, Annexin V	55.5 +/- 7.5 ug/mL (CHCl3)	55.5	True	[43,44]	PRIMARY_SOURCE_VERIFIED
+Table 2	in_vitro	Breast	Marbu Puttru	Maha Veera Mezhugu	Maha Veera Mezhugu	Mezhugu	herbomineral	MCF-7	MTT, Annexin V	5.18 ug/mL	5.18	False	[53]	PRIMARY_SOURCE_VERIFIED
+Table 2	in_vitro	Breast	Marbu Puttru	Rasagendhi Mezhugu	Rasagendhi Mezhugu	Mezhugu	herbomineral	MDA-MB-231	MTT	Reported GI50 [54]		True	[54,44]	PRIMARY_SOURCE_VERIFIED
+Table 2	in_vitro	Breast	Marbu Puttru	Panchamuga Chendooram	Panchamuga Chendooram	Chendooram	herbomineral	MCF-7	MTT	70.51 +/- 0.01 ug/mL	70.51	True	[55,56]	PRIMARY_SOURCE_VERIFIED
+Table 2	in_vitro	Breast	Marbu Puttru	Pancha pasana Chendooram	Pancha Pasana Chendooram	Chendooram	herbomineral	MCF-7	MTT, AO/EtBr, RT-PCR	59.26 mg/mL	59260.0	False	[57]	PRIMARY_SOURCE_VERIFIED
+Table 2	in_vitro	Breast	Marbu Puttru	Pattukarupu	Pattukaruppu	Chendooram	herbomineral	MCF-7	MTT	19.61 ug/mL	19.61	False	[58]	PRIMARY_SOURCE_VERIFIED
+Table 2	in_vitro	Breast	Marbu Puttru	Aya tambira chendooram	Aya Thambira Chendooram	Chendooram	herbomineral	MCF-7	MTT	22.9 ug/mL	22.9	False	[59]	PRIMARY_SOURCE_VERIFIED
+Table 2	in_vitro	Breast	Marbu Puttru	Thayiriya Vendhan Chendhuram	Thayiriya Vendhan Chendooram	Chendooram	herbomineral	MCF-7	MTT	0.291 ug/mL	0.291	False	[60]	PRIMARY_SOURCE_VERIFIED
+Table 2	in_vitro	Breast	Marbu Puttru	Chanda Marutha Chendooram	Chanda Marutha Chendooram	Chendooram	herbomineral	MCF-7	MTT	25.26 +/- 9.00 ug/mL	25.26	True	[61-63]	PRIMARY_SOURCE_VERIFIED
+Table 2	in_vitro	Breast	Marbu Puttru	Thambirakattu Chenduram	Thambirakattu Chenduram	Chendooram	herbomineral	MCF-7	MTT	17.67 ug/mL	17.67	True	[38]	PRIMARY_SOURCE_VERIFIED
+Table 2	in_vitro	Breast	Marbu Puttru	Poorna Chandrodhayam Chenduram	Poorna Chandrodhayam Chendooram	Chendooram	herbomineral	MDA-MB-231	MTT	70.5 ug/mL	70.5	True	[64,65]	PRIMARY_SOURCE_VERIFIED
+Table 2	in_vitro	Breast	Marbu Puttru	Maramanjal Chooranam	Maramanjal Chooranam	Chooranam	herbal	MCF-7	MTT	64.32 ug/mL	64.32	True	[66,67]	PRIMARY_SOURCE_VERIFIED
+Table 2	in_vitro	Breast	Marbu Puttru	Thiriphala Chooranam	Thiriphala Chooranam	Chooranam	herbal	MCF-7	MTT, Flow Cytometry, Bax/Bcl-2, Caspase-3/-9	Reported active [68]		True	[68,26]	PRIMARY_SOURCE_VERIFIED
+Table 2	in_vitro	Breast	Marbu Puttru	Veera Rasa Pathangam	Veera Rasa Pathangam	Pathangam	herbomineral	MCF-7	MTT	90.16 +/- 0.02 ug/mL	90.16	False	[55]	PRIMARY_SOURCE_VERIFIED
+Table 2	in_vitro	Breast	Marbu Puttru	Thanga Parpam	Thanga Parpam	Parpam	herbomineral	MCF-7	MTT	0.63 ug/mL	0.63	False	[69]	PRIMARY_SOURCE_VERIFIED
+Table 2	in_vitro	Breast	Marbu Puttru	Pirandai Uppu	Pirandai Uppu	Parpam	herbal	MCF-7	MTT	75 ug/mL	75.0	True	[70,71]	PRIMARY_SOURCE_VERIFIED
+Table 2	in_vitro	Breast	Marbu Puttru	Padikara Parpam coupled with L-Ascorbic Acid	Padikara Parpam	Parpam	mineral_animal	MCF-7	MTT	24.96 ug/mL	24.96	False	[72]	PRIMARY_SOURCE_VERIFIED
+Table 2	in_vitro	Breast	Marbu Puttru	Vembu Karpam	Vembu Karpam	Karpam	herbal	MCF-7	MTT	39.7 ug/mL	39.7	False	[73]	PRIMARY_SOURCE_VERIFIED
+Table 2	in_vitro	Breast	Marbu Puttru	Adaikamani Thailam	Adaikamani Thailam	Thailam	herbal	MCF-7	MTT	0.9120 uL/mL		False	[74]	PRIMARY_SOURCE_VERIFIED
+Table 2	in_vitro	Breast	Marbu Puttru	Karumsurathi Thailam	Karumsurathi Thailam	Thailam	herbal	MCF-7	MTT	19 ug/mL	19.0	False	[75]	PRIMARY_SOURCE_VERIFIED
+Table 2	in_vitro	Breast	Marbu Puttru	Semecarpus leghiyam fractions	Semecarpus Leghiyam	Legiyam	herbal	MCF-7	MTT	Active fractions [76]		False	[76]	PRIMARY_SOURCE_VERIFIED
+Table 3	in_vitro	Oral	Vaai Puttru	Neeradi Muthu Vallathy Ilagam	Neeradi Muthu Vallathy Ilagam	Legiyam	herbal	KB	MTT, PI, AO/EtBr	1.25 mg/mL	1250.0	False	[77]	PRIMARY_SOURCE_VERIFIED
+Table 3	in_vitro	Oral	Vaai Puttru	Mahavallathy leghiyam	Mahavallathy Leghiyam	Legiyam	herbal	KB	MTT, PI, AO/EtBr	3.25 mg/mL	3250.0	False	[77]	PRIMARY_SOURCE_VERIFIED
+Table 3	in_vitro	Oral	Vaai Puttru	Soodha Vallathy Urundai	Soodha Vallathy Urundai	Mathirai	herbomineral	KB	MTT, AO/EtBr	94.004862 ug/mL	94.005	False	[78]	PRIMARY_SOURCE_VERIFIED
+Table 3	in_vitro	Oral	Vaai Puttru	Thambira Chenduram	Thambira Chenduram	Chendooram	herbomineral	KB	MTT	78.458 ug/mL	78.458	False	[79]	PRIMARY_SOURCE_VERIFIED
+Table 3	in_vitro	Oral	Vaai Puttru	Vaan Mezhugu	Vaan Mezhugu	Mezhugu	herbomineral	KB	MTT, AO/EtBr	21.69 ug/mL	21.69	False	[80]	PRIMARY_SOURCE_VERIFIED
+Table 3	in_vitro	Oral	Vaai Puttru	Thiriphala Chooranam	Thiriphala Chooranam	Chooranam	herbal	KB	Transwell Invasion, Flow Cytometry, EdU, Western Blot	Active [81]		True	[81,26]	PRIMARY_SOURCE_VERIFIED
+Table 4	in_vitro	Lung	Puppusa Puttru	Thanga Parpam	Thanga Parpam	Parpam	herbomineral	A549	MTT	11.01 ug/mL	11.01	False	[69]	PRIMARY_SOURCE_VERIFIED
+Table 4	in_vitro	Lung	Puppusa Puttru	Vembu Karpam	Vembu Karpam	Karpam	herbal	A549	MTT	71.57 ug/mL	71.57	False	[73]	PRIMARY_SOURCE_VERIFIED
+Table 4	in_vitro	Lung	Puppusa Puttru	Kabasura Kudineer	Kabasura Kudineer	Kudineer	herbal	A549	MTT, RT-PCR	88.5 ug/mL	88.5	True	[82,83]	PRIMARY_SOURCE_VERIFIED
+Table 4	in_vitro	Lung	Puppusa Puttru	Sorgamara Ilai Chooranam	Sorgamara Ilai Chooranam	Chooranam	herbal	A549	MTT	88.43 ug/mL	88.43	True	[84,24]	PRIMARY_SOURCE_VERIFIED
+Table 4	in_vitro	Lung	Puppusa Puttru	Thambira Chenduram	Thambira Chenduram	Chendooram	herbomineral	A549	MTT	53.7163 ug/mL	53.7163	False	[85]	PRIMARY_SOURCE_VERIFIED
+Table 4	in_vitro	Lung	Puppusa Puttru	Kaalamega Narayana Chendooram	Kaalamega Narayana Chendooram	Chendooram	herbomineral	A549	MTT	50 ug/mL	50.0	True	[86,87]	PRIMARY_SOURCE_VERIFIED
+Table 4	in_vitro	Lung	Puppusa Puttru	Kaandha Chenduram	Kaandha Chenduram	Chendooram	herbomineral	A549	MTT, DNA Fragmentation, Cell Cycle	24.75 +/- 0.028 ug/mL	24.75	False	[88]	PRIMARY_SOURCE_VERIFIED
+Table 5	in_vitro	Hepatic	Eeral Puttru	Sangu chunnam	Sangu Chunnam	Chunnam	mineral_animal	HepG2	MTT	84.64 ug/mL	84.64	True	[89,90]	PRIMARY_SOURCE_VERIFIED
+Table 5	in_vitro	Hepatic	Eeral Puttru	Nagarasasa parpam	Naga Rasa Parpam	Parpam	herbomineral	HepG2	MTT	7 ug/mL	7.0	False	[91]	PRIMARY_SOURCE_VERIFIED
+Table 5	in_vitro	Hepatic	Eeral Puttru	Thanga Parpam	Thanga Parpam	Parpam	herbomineral	HepG2	MTT	3.51 ug/mL	3.51	False	[69]	PRIMARY_SOURCE_VERIFIED
+Table 5	in_vitro	Hepatic	Eeral Puttru	Thiriphala Chooranam	Thiriphala Chooranam	Chooranam	herbal	HepG2	MTT	77.63 ug/mL	77.63	True	[92,26]	PRIMARY_SOURCE_VERIFIED
+Table 5	in_vitro	Hepatic	Eeral Puttru	Thambirakattu Chenduram	Thambirakattu Chenduram	Chendooram	herbomineral	HepG2	MTT	20.21 ug/mL	20.21	True	[38]	PRIMARY_SOURCE_VERIFIED
+Table 5	in_vitro	Hepatic	Eeral Puttru	Kaandha Chenduam	Kaandha Chenduram	Chendooram	herbomineral	HepG2	MTT	212.68 ug/mL	212.68	False	[93]	PRIMARY_SOURCE_VERIFIED
+Table 6	in_vitro	Prostate	Prostate Puttru	Thanga Parpam	Thanga Parpam	Parpam	herbomineral	PC3	MTT	6.65 ug/mL	6.65	False	[69]	PRIMARY_SOURCE_VERIFIED
+Table 6	in_vitro	Prostate	Prostate Puttru	Chloroform extract - Rasagenthi legiyam	Rasagendhi Mezhugu	Legiyam	herbomineral	PC3	MTT	0.075 ug/mL (CHCl3); 3.68-3.84 ug/mL other	0.075	False	[94]	PRIMARY_SOURCE_VERIFIED
+Table 6	in_vitro	Prostate	Prostate Puttru	Thiriphala Chooranam	Thiriphala Chooranam	Chooranam	herbal	LNCaP	MTT	90 ug/mL (96h)	90.0	True	[95,26]	PRIMARY_SOURCE_VERIFIED
+Table 7	in_vitro	Ovarian	Anda Puttru	Nandhi Mezhugu	Nandhi Mezhugu	Mezhugu	herbomineral	PA-1	MTT	402.1 +/- 71.53 ug/mL	402.1	True	[96,39]	PRIMARY_SOURCE_VERIFIED
+Table 7	in_vitro	Ovarian	Anda Puttru	Navamani Chenduram	Navamani Chenduram	Chendooram	herbomineral	PA-1	MTT	153.1 +/- 9.583 ug/mL	153.1	False	[97]	PRIMARY_SOURCE_VERIFIED
+Table 7	in_vitro	Ovarian	Anda Puttru	Thiripala Chooranam	Thiriphala Chooranam	Chooranam	herbal	PA-1	MTT, CCK-8, ELISA, Western Blot	98.28 +/- 13.71 ug/mL	98.28	True	[25,26]	PRIMARY_SOURCE_VERIFIED
+Table 8	in_vitro	Blood	Raktha Puttru	Padigara parpam	Padikara Parpam	Parpam	mineral_animal	THP-1	MTT, AO/EtBr	115 ug/mL	115.0	False	[98]	PRIMARY_SOURCE_VERIFIED
+Table 9	in_vitro	Pancreatic	Kanaiya Puttru	Thiriphala Chooranam	Thiriphala Chooranam	Chooranam	herbal	Capan-2, BxPC-3	SRB, Apoptosis, Western Blot	50 ug/mL	50.0	True	[99,26]	PRIMARY_SOURCE_VERIFIED
+Table 10	in_vitro	Colon	Kudal Puttru	Rasagendhi Mezhugu	Rasagendhi Mezhugu	Mezhugu	herbomineral	HCT-116, COLO-205	MTT	Reported GI50 [54]		True	[54,44]	PRIMARY_SOURCE_VERIFIED
+Table 10	in_vitro	Colon	Kudal Puttru	Kodiveli Chooranam	Kodiveli Chooranam	Chooranam	herbal	HT-29	MTT	Approx 50 ug/mL	50.0	False	[100]	PRIMARY_SOURCE_VERIFIED
+Table 10	in_vitro	Colon	Kudal Puttru	Thiripala Chooranam	Thiriphala Chooranam	Chooranam	herbal	HCT-116, HCCSC	BrdU, Colony Formation, Western Blot	104 +/- 5 ug/mL (HCCSC); 153 +/- 8 ug/mL (HCT-116)	104.0	True	[101]	PRIMARY_SOURCE_VERIFIED
+Table 10	in_vitro	Colon	Kudal Puttru	Kaantha Chenduram	Kaandha Chenduram	Chendooram	herbomineral	HT-29	MTT, DNA Fragmentation, Cell Cycle	28.8 +/- 0.032 ug/mL	28.8	False	[88]	PRIMARY_SOURCE_VERIFIED
+Table 11	in_vitro	Testicular	Beeja Puttru	Nandhi Mezhugu	Nandhi Mezhugu	Mezhugu	herbomineral	TM3	MTT, Annexin V	103.29 ug/mL	103.29	True	[102,40]	PRIMARY_SOURCE_VERIFIED
+Table 11	in_vitro	Testicular	Beeja Puttru	Vaalai Rasa Mezhugu	Vaalai Rasa Mezhugu	Mezhugu	herbomineral	TM3	MTT, Annexin V	4.21 ug/mL	4.21	True	[103,104]	PRIMARY_SOURCE_VERIFIED
+Table 12	in_vivo	Melanoma	Puttru	Thiriphala Chooranam	Thiriphala Chooranam	Chooranam	herbal	B16F10 Melanoma Swiss Albino Mice	In vivo tumor regression	Positive in vivo		True	[105,26]	PRIMARY_SOURCE_VERIFIED
+Table 12	in_vivo	Oral	Vaai Puttru	Mahavallathy ilagam	Mahavallathy Leghiyam	Legiyam	herbal	Wistar Rat Oral Cancer	In vivo	Positive in vivo		False	[106]	PRIMARY_SOURCE_VERIFIED
+Table 12	in_vivo	Hepatic	Eeral Puttru	Kalpaamurtham	Kalpaamrutham	Nei	herbal	Male Wistar Rat HCC	In vivo	Positive in vivo		True	[107,108]	PRIMARY_SOURCE_VERIFIED
+Table 12	in_vivo	Lymphoma	Kazhalai	Velvanga Parpam	Velvanga Parpam	Parpam	herbomineral	Dalton Ascites Lymphoma Mice	In vivo	Positive in vivo		True	[109,110]	PRIMARY_SOURCE_VERIFIED
+Table 12	in_vivo	Breast / Lymphoma	Marbu Puttru	Sivanar Amirtham	Sivanar Amirtham	Chooranam	herbomineral	DAL Mice & BaP Breast Cancer Rats	In vivo	Positive in vivo		False	[111,112]	PRIMARY_SOURCE_VERIFIED
+Table 12	in_vivo	Lymphoma	Kazhalai	Guru Pathangam	Guru Pathangam	Pathangam	herbomineral	Dalton Ascites Lymphoma Mice	In vivo	Positive in vivo		False	[113]	PRIMARY_SOURCE_VERIFIED
+Table 12	in_vivo	Colon	Kudal Puttru	Rasagendhi mezhugu	Rasagendhi Mezhugu	Mezhugu	herbomineral	BALB/c CT26 Colon Carcinoma Mice	In vivo	Positive in vivo		True	[114,44]	PRIMARY_SOURCE_VERIFIED
+Table 12	in_vivo	Lymphoma	Kazhalai	Rasathailam	Rasa Thailam	Thailam	herbomineral	Dalton Ascites Lymphoma Mice	In vivo	Positive in vivo		False	[115]	PRIMARY_SOURCE_VERIFIED
+Table 12	in_vivo	Hepatic	Eeral Puttru	Kadukkai Mathirai	Kadukkai Mathirai	Mathirai	herbomineral	DEN Hepatic Carcinoma Rats	In vivo	Positive in vivo		True	[116,117]	PRIMARY_SOURCE_VERIFIED

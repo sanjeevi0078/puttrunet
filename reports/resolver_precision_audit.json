@@ -1,0 +1,1504 @@
+{
+  "provenance": "COMPUTED",
+  "generated_at_utc": "2026-12-27T11:42:26.544907+00:00",
+  "item_1_1_vellai_collision": {
+    "status_before_audit": "DOCUMENTED_ONLY_NOT_FIXED",
+    "status_after_audit": "FIXED_AND_VERIFIED",
+    "n_pre_fix_vellai_cucumis_collisions": 17,
+    "n_post_fix_remaining_vellai_cucumis_collisions": 0,
+    "before_after_17_mentions": [
+      {
+        "formulation_id": "SFIVOL1_P0034_004",
+        "page": 34,
+        "tamil_name_query": "Vellaip Pataénam",
+        "before_tier": "RESOLVED",
+        "before_origin": "plant",
+        "before_species": "Cucumis sativus",
+        "before_rule": "prefix_first_word_PLUS_fuzzy (vellai~vellati, r=0.9231)",
+        "after_tier": "UNRESOLVED",
+        "after_origin": "metal_or_mineral",
+        "after_species": null,
+        "after_mineral_hint": "Arsenic Trioxide / White Arsenic (SFI Part I OCR)",
+        "after_route": "nonbotanical_mineral_lexicon"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0040_003",
+        "page": 40,
+        "tamil_name_query": "Vellai VehkaZyacciru",
+        "before_tier": "RESOLVED",
+        "before_origin": "plant",
+        "before_species": "Cucumis sativus",
+        "before_rule": "prefix_first_word_PLUS_fuzzy (vellai~vellati, r=0.9231)",
+        "after_tier": "UNRESOLVED",
+        "after_origin": "unknown",
+        "after_species": null,
+        "after_mineral_hint": null,
+        "after_route": "unresolved"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0064_003",
+        "page": 64,
+        "tamil_name_query": "Vellaic cattic cAranai vér",
+        "before_tier": "RESOLVED",
+        "before_origin": "plant",
+        "before_species": "Cucumis sativus",
+        "before_rule": "prefix_first_word_PLUS_fuzzy (vellai~vellati, r=0.9231)",
+        "after_tier": "UNRESOLVED",
+        "after_origin": "unknown",
+        "after_species": null,
+        "after_mineral_hint": null,
+        "after_route": "unresolved"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0065_001",
+        "page": 65,
+        "tamil_name_query": "Vellaip pasinam",
+        "before_tier": "RESOLVED",
+        "before_origin": "plant",
+        "before_species": "Cucumis sativus",
+        "before_rule": "prefix_first_word_PLUS_fuzzy (vellai~vellati, r=0.9231)",
+        "after_tier": "UNRESOLVED",
+        "after_origin": "metal_or_mineral",
+        "after_species": null,
+        "after_mineral_hint": "Arsenic Trioxide / White Arsenic (SFI Part I OCR)",
+        "after_route": "nonbotanical_mineral_lexicon"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0085_002",
+        "page": 85,
+        "tamil_name_query": "Vellai venkayac céru _—",
+        "before_tier": "RESOLVED",
+        "before_origin": "plant",
+        "before_species": "Cucumis sativus",
+        "before_rule": "prefix_first_word_PLUS_fuzzy (vellai~vellati, r=0.9231)",
+        "after_tier": "RESOLVED",
+        "after_origin": "plant",
+        "after_species": "Allium cepa",
+        "after_mineral_hint": null,
+        "after_route": "fuzzy_sequence_matcher"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0086_003",
+        "page": 86,
+        "tamil_name_query": "Vellaip patinam",
+        "before_tier": "RESOLVED",
+        "before_origin": "plant",
+        "before_species": "Cucumis sativus",
+        "before_rule": "prefix_first_word_PLUS_fuzzy (vellai~vellati, r=0.9231)",
+        "after_tier": "UNRESOLVED",
+        "after_origin": "metal_or_mineral",
+        "after_species": null,
+        "after_mineral_hint": "Arsenic Trioxide / White Arsenic (SFI Part I OCR)",
+        "after_route": "nonbotanical_mineral_lexicon"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0088_002",
+        "page": 88,
+        "tamil_name_query": "Vellaip pifinam =",
+        "before_tier": "RESOLVED",
+        "before_origin": "plant",
+        "before_species": "Cucumis sativus",
+        "before_rule": "prefix_first_word_PLUS_fuzzy (vellai~vellati, r=0.9231)",
+        "after_tier": "UNRESOLVED",
+        "after_origin": "metal_or_mineral",
+        "after_species": null,
+        "after_mineral_hint": "Arsenic Trioxide / White Arsenic (SFI Part I OCR)",
+        "after_route": "nonbotanical_mineral_lexicon"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0103_003",
+        "page": 103,
+        "tamil_name_query": "Vellai erukkam pit",
+        "before_tier": "RESOLVED",
+        "before_origin": "plant",
+        "before_species": "Cucumis sativus",
+        "before_rule": "prefix_first_word_PLUS_fuzzy (vellai~vellati, r=0.9231)",
+        "after_tier": "RESOLVED",
+        "after_origin": "plant",
+        "after_species": "Calotropis procera",
+        "after_mineral_hint": null,
+        "after_route": "fuzzy_sequence_matcher"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0103_004",
+        "page": 103,
+        "tamil_name_query": "Vellaip patanam",
+        "before_tier": "RESOLVED",
+        "before_origin": "plant",
+        "before_species": "Cucumis sativus",
+        "before_rule": "prefix_first_word_PLUS_fuzzy (vellai~vellati, r=0.9231)",
+        "after_tier": "UNRESOLVED",
+        "after_origin": "metal_or_mineral",
+        "after_species": null,
+        "after_mineral_hint": "Arsenic Trioxide / White Arsenic (SFI Part I)",
+        "after_route": "nonbotanical_mineral_lexicon"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0105_001",
+        "page": 105,
+        "tamil_name_query": "Vellaic cattaranaiccamu",
+        "before_tier": "RESOLVED",
+        "before_origin": "plant",
+        "before_species": "Cucumis sativus",
+        "before_rule": "prefix_first_word_PLUS_fuzzy (vellai~vellati, r=0.9231)",
+        "after_tier": "RESOLVED",
+        "after_origin": "plant",
+        "after_species": "Zaleya decandra",
+        "after_mineral_hint": null,
+        "after_route": "fuzzy_sequence_matcher"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0110_002",
+        "page": 110,
+        "tamil_name_query": "Vellaic cdranaic cru =",
+        "before_tier": "RESOLVED",
+        "before_origin": "plant",
+        "before_species": "Cucumis sativus",
+        "before_rule": "prefix_first_word_PLUS_fuzzy (vellai~vellati, r=0.9231)",
+        "after_tier": "UNRESOLVED",
+        "after_origin": "unknown",
+        "after_species": null,
+        "after_mineral_hint": null,
+        "after_route": "unresolved"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0111_002",
+        "page": 111,
+        "tamil_name_query": "Vellaip patanam",
+        "before_tier": "RESOLVED",
+        "before_origin": "plant",
+        "before_species": "Cucumis sativus",
+        "before_rule": "prefix_first_word_PLUS_fuzzy (vellai~vellati, r=0.9231)",
+        "after_tier": "UNRESOLVED",
+        "after_origin": "metal_or_mineral",
+        "after_species": null,
+        "after_mineral_hint": "Arsenic Trioxide / White Arsenic (SFI Part I)",
+        "after_route": "nonbotanical_mineral_lexicon"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0120_003",
+        "page": 120,
+        "tamil_name_query": "Vellai kufkiliyam",
+        "before_tier": "RESOLVED",
+        "before_origin": "plant",
+        "before_species": "Cucumis sativus",
+        "before_rule": "prefix_first_word_PLUS_fuzzy (vellai~vellati, r=0.9231)",
+        "after_tier": "UNRESOLVED",
+        "after_origin": "unknown",
+        "after_species": null,
+        "after_mineral_hint": null,
+        "after_route": "unresolved"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0121_002",
+        "page": 121,
+        "tamil_name_query": "Vellatiup pal 'sufficient quantity",
+        "before_tier": "RESOLVED",
+        "before_origin": "plant",
+        "before_species": "Cucumis sativus",
+        "before_rule": "prefix_first_word_PLUS_fuzzy (vellatiu~vellati, r=0.9333)",
+        "after_tier": "UNRESOLVED",
+        "after_origin": "animal",
+        "after_species": null,
+        "after_mineral_hint": "Milk of the goat : g",
+        "after_route": "nonbotanical_fuzzy_sfi_table"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0125_004",
+        "page": 125,
+        "tamil_name_query": "Vellai venkayac cayu",
+        "before_tier": "RESOLVED",
+        "before_origin": "plant",
+        "before_species": "Cucumis sativus",
+        "before_rule": "prefix_first_word_PLUS_fuzzy (vellai~vellati, r=0.9231)",
+        "after_tier": "RESOLVED",
+        "after_origin": "plant",
+        "after_species": "Allium cepa",
+        "after_mineral_hint": null,
+        "after_route": "fuzzy_sequence_matcher"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0158_002",
+        "page": 158,
+        "tamil_name_query": "Vellaik kuakiliyam",
+        "before_tier": "RESOLVED",
+        "before_origin": "plant",
+        "before_species": "Cucumis sativus",
+        "before_rule": "prefix_first_word_PLUS_fuzzy (vellai~vellati, r=0.9231)",
+        "after_tier": "UNRESOLVED",
+        "after_origin": "unknown",
+        "after_species": null,
+        "after_mineral_hint": null,
+        "after_route": "unresolved"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0183_005",
+        "page": 183,
+        "tamil_name_query": "Vellaip patanam",
+        "before_tier": "RESOLVED",
+        "before_origin": "plant",
+        "before_species": "Cucumis sativus",
+        "before_rule": "prefix_first_word_PLUS_fuzzy (vellai~vellati, r=0.9231)",
+        "after_tier": "UNRESOLVED",
+        "after_origin": "metal_or_mineral",
+        "after_species": null,
+        "after_mineral_hint": "Arsenic Trioxide / White Arsenic (SFI Part I)",
+        "after_route": "nonbotanical_mineral_lexicon"
+      }
+    ]
+  },
+  "item_1_2_rule_class_audit": [
+    {
+      "rank": 1,
+      "risk_level": "CRITICAL",
+      "rule_name": "Unconstrained first-word prefix fallback + fuzzy (`toks[0]` >=5 chars)",
+      "pre_fix_mentions": 128,
+      "post_fix_mentions": 0,
+      "shortest_or_weakest_match": "'Vellai* -> vellai ~ vellati' (len=6, r=0.9231 => Cucumis sativus, 16 false + 1 goat milk)",
+      "fix_status": "ELIMINATED: blocked _TAMIL_MODIFIER_PREFIXES + requires all trailing tokens to be verified part/dosage tokens."
+    },
+    {
+      "rank": 2,
+      "risk_level": "CRITICAL",
+      "rule_name": "Plant lookup executed BEFORE Non-Botanical Mineral/Animal Gate",
+      "pre_fix_mentions": 33,
+      "post_fix_mentions": 0,
+      "shortest_or_weakest_match": "'Venkaram -> venkayam' (Borax -> Onion, r=0.875, 16x); 'Vellaip pasinam' (As2O3 -> Cucumber, 7x); 'Mafical meluku' (Beeswax -> Rubia, 1x)",
+      "fix_status": "FIXED: Step 0 Pre-Plant Mineral/Animal Gate + Step 2 Fuzzy Non-Botanical Parity Check run BEFORE botanical matching."
+    },
+    {
+      "rank": 3,
+      "risk_level": "HIGH",
+      "rule_name": "OCR leading `bl`/`hl` -> `el` without minimum length",
+      "pre_fix_mentions": 4,
+      "post_fix_mentions": 3,
+      "shortest_or_weakest_match": "'Bl -> el' (len=2 => Sesamum indicum on p.85)",
+      "fix_status": "GUARDED: Restricted to len >= 4 (`blam -> elam`), blocking len=2 `'Bl' -> 'el'`; flagged LOW_CONFIDENCE."
+    },
+    {
+      "rank": 4,
+      "risk_level": "HIGH",
+      "rule_name": "Unweighted `SequenceMatcher >= 0.86` across SFI single-drug keys (len >= 6)",
+      "pre_fix_mentions": 224,
+      "post_fix_mentions": 231,
+      "shortest_or_weakest_match": "'Venkaram ~ venkayam' (r=0.875, Borax->Onion [fixed]), 'Atatdtai ~ atattai' (r=0.933, Justicia->Alpinia), 'Valutuvai' tie (0.8889 Solanum vs Celastrus)",
+      "fix_status": "MITIGATED: Preceded by Mineral/Animal Parity Check + length-diff tie-breaker; ALL fuzzy resolutions flagged LOW_CONFIDENCE."
+    },
+    {
+      "rank": 5,
+      "risk_level": "MODERATE",
+      "rule_name": "Guarded first-word + trailing part/dosage strip (`prefix_first_word` + `prefix_plus_fuzzy`)",
+      "pre_fix_mentions": 183,
+      "post_fix_mentions": 238,
+      "shortest_or_weakest_match": "'Attip pal -> atti' (len=4 => Ficus racemosa); 'Carkkarai Curakkankai -> carkkarai' [blocked post-fix]",
+      "fix_status": "RESTRICTED: Multi-herb & modifier collisions blocked; only verified right-side part/dosage strips allowed; flagged LOW_CONFIDENCE."
+    },
+    {
+      "rank": 6,
+      "risk_level": "MODERATE",
+      "rule_name": "Glued suffix / internal infix part split (`_SFI_DRUG_PART_SUFFIXES`, `ilaic/verc/pala/camilac`)",
+      "pre_fix_mentions": 32,
+      "post_fix_mentions": 59,
+      "shortest_or_weakest_match": "'Puli ilai -> puli' (len=4), 'Matulampala iracam -> matulam' (fruit-juice homonym masked cleanly vs Hg)",
+      "fix_status": "FLAGGED LOW_CONFIDENCE; homograph-masked vs Hg (`*pala iracam`) and `Nīraṭi muttu` (`(?:neeradi|nirati)\\s*mut(?:t|th)?u`)."
+    },
+    {
+      "rank": 7,
+      "risk_level": "LOW",
+      "rule_name": "Trailing `-ai / -ay / -ey` ISO-15919 vowel equivalence (`len >= 5`)",
+      "pre_fix_mentions": 58,
+      "post_fix_mentions": 60,
+      "shortest_or_weakest_match": "'Enney -> ennai' (len=5 => Madhuca longifolia)",
+      "fix_status": "RETAINED & FLAGGED LOW_CONFIDENCE (non-exact printed spelling)."
+    },
+    {
+      "rank": 8,
+      "risk_level": "LOW",
+      "rule_name": "Space-collapsed SFI match + IMPPAT synonym / 0.92 binomial fuzzy hop",
+      "pre_fix_mentions": 23,
+      "post_fix_mentions": 24,
+      "shortest_or_weakest_match": "'Na pi -> napi' (len=4 => Aconitum ferox); 4 IMPPAT spelling fixes (`Hygrophilla -> Hygrophila`)",
+      "fix_status": "RETAINED & FLAGGED LOW_CONFIDENCE (requires non-trivial string normalization or synonym hop)."
+    },
+    {
+      "rank": 9,
+      "risk_level": "BASELINE_EXACT",
+      "rule_name": "Exact printed SFI/SPI key + exact canonical IMPPAT binomial (`HIGH_CONFIDENCE`)",
+      "pre_fix_mentions": 346,
+      "post_fix_mentions": 352,
+      "shortest_or_weakest_match": "'El -> el' (len=2, Sesamum indicum); 'Omam -> omam' (len=4, Trachyspermum ammi)",
+      "fix_status": "HIGH_CONFIDENCE exact printed match (`_` trailing rule noise stripped cleanly during normalization)."
+    }
+  ],
+  "item_1_3_mineral_plant_cross_contamination": {
+    "n_pre_fix_mineral_table_or_lexicon_bypasses": 23,
+    "n_pre_fix_qualifier_or_lexicon_flagged": 66,
+    "pre_fix_bypass_examples": [
+      {
+        "formulation_id": "SFIVOL1_P0034_004",
+        "page": 34,
+        "tamil_name_query": "Vellaip Pataénam",
+        "before_tier": "RESOLVED",
+        "before_species": "Cucumis sativus",
+        "before_rule": "prefix_first_word_PLUS_fuzzy",
+        "mineral_lexicon_or_hint": "Arsenic Trioxide / White Arsenic (SFI Part I OCR)",
+        "in_sfi_nonbotanical_table": true,
+        "matched_qualifiers": [
+          "vellai",
+          "pataenam"
+        ],
+        "after_tier": "UNRESOLVED",
+        "after_origin": "metal_or_mineral",
+        "after_species": null,
+        "after_mineral_hint": "Arsenic Trioxide / White Arsenic (SFI Part I OCR)",
+        "after_route": "nonbotanical_mineral_lexicon"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0043_002",
+        "page": 43,
+        "tamil_name_query": "Venkaram",
+        "before_tier": "RESOLVED",
+        "before_species": "Allium cepa",
+        "before_rule": "fuzzy_sequence_matcher",
+        "mineral_lexicon_or_hint": "Sodium Biborate / Borax (SFI Part I)",
+        "in_sfi_nonbotanical_table": true,
+        "matched_qualifiers": [
+          "venkaram"
+        ],
+        "after_tier": "UNRESOLVED",
+        "after_origin": "metal_or_mineral",
+        "after_species": null,
+        "after_mineral_hint": "Sodium Biborate / Borax (SFI Part I)",
+        "after_route": "nonbotanical_sfi_table"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0053_001",
+        "page": 53,
+        "tamil_name_query": "Venkaram",
+        "before_tier": "RESOLVED",
+        "before_species": "Allium cepa",
+        "before_rule": "fuzzy_sequence_matcher",
+        "mineral_lexicon_or_hint": "Sodium Biborate / Borax (SFI Part I)",
+        "in_sfi_nonbotanical_table": true,
+        "matched_qualifiers": [
+          "venkaram"
+        ],
+        "after_tier": "UNRESOLVED",
+        "after_origin": "metal_or_mineral",
+        "after_species": null,
+        "after_mineral_hint": "Sodium Biborate / Borax (SFI Part I)",
+        "after_route": "nonbotanical_sfi_table"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0064_001",
+        "page": 64,
+        "tamil_name_query": "Venkaram  _",
+        "before_tier": "RESOLVED",
+        "before_species": "Allium cepa",
+        "before_rule": "prefix_first_word_PLUS_fuzzy",
+        "mineral_lexicon_or_hint": "Sodium Biborate / Borax (SFI Part I)",
+        "in_sfi_nonbotanical_table": false,
+        "matched_qualifiers": [
+          "venkaram"
+        ],
+        "after_tier": "UNRESOLVED",
+        "after_origin": "metal_or_mineral",
+        "after_species": null,
+        "after_mineral_hint": "Sodium Biborate / Borax (SFI Part I)",
+        "after_route": "nonbotanical_sfi_table"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0065_001",
+        "page": 65,
+        "tamil_name_query": "Vellaip pasinam",
+        "before_tier": "RESOLVED",
+        "before_species": "Cucumis sativus",
+        "before_rule": "prefix_first_word_PLUS_fuzzy",
+        "mineral_lexicon_or_hint": "Arsenic Trioxide / White Arsenic (SFI Part I OCR)",
+        "in_sfi_nonbotanical_table": true,
+        "matched_qualifiers": [
+          "vellai",
+          "pasinam"
+        ],
+        "after_tier": "UNRESOLVED",
+        "after_origin": "metal_or_mineral",
+        "after_species": null,
+        "after_mineral_hint": "Arsenic Trioxide / White Arsenic (SFI Part I OCR)",
+        "after_route": "nonbotanical_mineral_lexicon"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0076_001",
+        "page": 76,
+        "tamil_name_query": "Venkaram _",
+        "before_tier": "RESOLVED",
+        "before_species": "Allium cepa",
+        "before_rule": "prefix_first_word_PLUS_fuzzy",
+        "mineral_lexicon_or_hint": "Sodium Biborate / Borax (SFI Part I)",
+        "in_sfi_nonbotanical_table": false,
+        "matched_qualifiers": [
+          "venkaram"
+        ],
+        "after_tier": "UNRESOLVED",
+        "after_origin": "metal_or_mineral",
+        "after_species": null,
+        "after_mineral_hint": "Sodium Biborate / Borax (SFI Part I)",
+        "after_route": "nonbotanical_sfi_table"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0077_002",
+        "page": 77,
+        "tamil_name_query": "Venkaram",
+        "before_tier": "RESOLVED",
+        "before_species": "Allium cepa",
+        "before_rule": "fuzzy_sequence_matcher",
+        "mineral_lexicon_or_hint": "Sodium Biborate / Borax (SFI Part I)",
+        "in_sfi_nonbotanical_table": true,
+        "matched_qualifiers": [
+          "venkaram"
+        ],
+        "after_tier": "UNRESOLVED",
+        "after_origin": "metal_or_mineral",
+        "after_species": null,
+        "after_mineral_hint": "Sodium Biborate / Borax (SFI Part I)",
+        "after_route": "nonbotanical_sfi_table"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0079_001",
+        "page": 79,
+        "tamil_name_query": "Venkaram",
+        "before_tier": "RESOLVED",
+        "before_species": "Allium cepa",
+        "before_rule": "fuzzy_sequence_matcher",
+        "mineral_lexicon_or_hint": "Sodium Biborate / Borax (SFI Part I)",
+        "in_sfi_nonbotanical_table": true,
+        "matched_qualifiers": [
+          "venkaram"
+        ],
+        "after_tier": "UNRESOLVED",
+        "after_origin": "metal_or_mineral",
+        "after_species": null,
+        "after_mineral_hint": "Sodium Biborate / Borax (SFI Part I)",
+        "after_route": "nonbotanical_sfi_table"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0086_003",
+        "page": 86,
+        "tamil_name_query": "Vellaip patinam",
+        "before_tier": "RESOLVED",
+        "before_species": "Cucumis sativus",
+        "before_rule": "prefix_first_word_PLUS_fuzzy",
+        "mineral_lexicon_or_hint": "Arsenic Trioxide / White Arsenic (SFI Part I OCR)",
+        "in_sfi_nonbotanical_table": true,
+        "matched_qualifiers": [
+          "vellai",
+          "patinam"
+        ],
+        "after_tier": "UNRESOLVED",
+        "after_origin": "metal_or_mineral",
+        "after_species": null,
+        "after_mineral_hint": "Arsenic Trioxide / White Arsenic (SFI Part I OCR)",
+        "after_route": "nonbotanical_mineral_lexicon"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0088_002",
+        "page": 88,
+        "tamil_name_query": "Vellaip pifinam =",
+        "before_tier": "RESOLVED",
+        "before_species": "Cucumis sativus",
+        "before_rule": "prefix_first_word_PLUS_fuzzy",
+        "mineral_lexicon_or_hint": "Arsenic Trioxide / White Arsenic (SFI Part I OCR)",
+        "in_sfi_nonbotanical_table": true,
+        "matched_qualifiers": [
+          "vellai",
+          "pifinam"
+        ],
+        "after_tier": "UNRESOLVED",
+        "after_origin": "metal_or_mineral",
+        "after_species": null,
+        "after_mineral_hint": "Arsenic Trioxide / White Arsenic (SFI Part I OCR)",
+        "after_route": "nonbotanical_mineral_lexicon"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0102_003",
+        "page": 102,
+        "tamil_name_query": "Venkaram + part &",
+        "before_tier": "RESOLVED",
+        "before_species": "Allium cepa",
+        "before_rule": "prefix_first_word_PLUS_fuzzy",
+        "mineral_lexicon_or_hint": "Sodium Biborate / Borax (SFI Part I)",
+        "in_sfi_nonbotanical_table": false,
+        "matched_qualifiers": [
+          "venkaram"
+        ],
+        "after_tier": "UNRESOLVED",
+        "after_origin": "metal_or_mineral",
+        "after_species": null,
+        "after_mineral_hint": "Sodium Biborate / Borax (SFI Part I)",
+        "after_route": "nonbotanical_sfi_table"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0103_001",
+        "page": 103,
+        "tamil_name_query": "Venkaram",
+        "before_tier": "RESOLVED",
+        "before_species": "Allium cepa",
+        "before_rule": "fuzzy_sequence_matcher",
+        "mineral_lexicon_or_hint": "Sodium Biborate / Borax (SFI Part I)",
+        "in_sfi_nonbotanical_table": true,
+        "matched_qualifiers": [
+          "venkaram"
+        ],
+        "after_tier": "UNRESOLVED",
+        "after_origin": "metal_or_mineral",
+        "after_species": null,
+        "after_mineral_hint": "Sodium Biborate / Borax (SFI Part I)",
+        "after_route": "nonbotanical_sfi_table"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0103_002",
+        "page": 103,
+        "tamil_name_query": "Venkaram",
+        "before_tier": "RESOLVED",
+        "before_species": "Allium cepa",
+        "before_rule": "fuzzy_sequence_matcher",
+        "mineral_lexicon_or_hint": "Sodium Biborate / Borax (SFI Part I)",
+        "in_sfi_nonbotanical_table": true,
+        "matched_qualifiers": [
+          "venkaram"
+        ],
+        "after_tier": "UNRESOLVED",
+        "after_origin": "metal_or_mineral",
+        "after_species": null,
+        "after_mineral_hint": "Sodium Biborate / Borax (SFI Part I)",
+        "after_route": "nonbotanical_sfi_table"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0103_004",
+        "page": 103,
+        "tamil_name_query": "Vellaip patanam",
+        "before_tier": "RESOLVED",
+        "before_species": "Cucumis sativus",
+        "before_rule": "prefix_first_word_PLUS_fuzzy",
+        "mineral_lexicon_or_hint": "Arsenic Trioxide / White Arsenic (SFI Part I)",
+        "in_sfi_nonbotanical_table": true,
+        "matched_qualifiers": [
+          "vellai",
+          "patanam"
+        ],
+        "after_tier": "UNRESOLVED",
+        "after_origin": "metal_or_mineral",
+        "after_species": null,
+        "after_mineral_hint": "Arsenic Trioxide / White Arsenic (SFI Part I)",
+        "after_route": "nonbotanical_mineral_lexicon"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0106_002",
+        "page": 106,
+        "tamil_name_query": "Venkaram",
+        "before_tier": "RESOLVED",
+        "before_species": "Allium cepa",
+        "before_rule": "fuzzy_sequence_matcher",
+        "mineral_lexicon_or_hint": "Sodium Biborate / Borax (SFI Part I)",
+        "in_sfi_nonbotanical_table": true,
+        "matched_qualifiers": [
+          "venkaram"
+        ],
+        "after_tier": "UNRESOLVED",
+        "after_origin": "metal_or_mineral",
+        "after_species": null,
+        "after_mineral_hint": "Sodium Biborate / Borax (SFI Part I)",
+        "after_route": "nonbotanical_sfi_table"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0107_001",
+        "page": 107,
+        "tamil_name_query": "Venkaram",
+        "before_tier": "RESOLVED",
+        "before_species": "Allium cepa",
+        "before_rule": "fuzzy_sequence_matcher",
+        "mineral_lexicon_or_hint": "Sodium Biborate / Borax (SFI Part I)",
+        "in_sfi_nonbotanical_table": true,
+        "matched_qualifiers": [
+          "venkaram"
+        ],
+        "after_tier": "UNRESOLVED",
+        "after_origin": "metal_or_mineral",
+        "after_species": null,
+        "after_mineral_hint": "Sodium Biborate / Borax (SFI Part I)",
+        "after_route": "nonbotanical_sfi_table"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0109_002",
+        "page": 109,
+        "tamil_name_query": "Venkaram",
+        "before_tier": "RESOLVED",
+        "before_species": "Allium cepa",
+        "before_rule": "fuzzy_sequence_matcher",
+        "mineral_lexicon_or_hint": "Sodium Biborate / Borax (SFI Part I)",
+        "in_sfi_nonbotanical_table": true,
+        "matched_qualifiers": [
+          "venkaram"
+        ],
+        "after_tier": "UNRESOLVED",
+        "after_origin": "metal_or_mineral",
+        "after_species": null,
+        "after_mineral_hint": "Sodium Biborate / Borax (SFI Part I)",
+        "after_route": "nonbotanical_sfi_table"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0110_001",
+        "page": 110,
+        "tamil_name_query": "Venkaram",
+        "before_tier": "RESOLVED",
+        "before_species": "Allium cepa",
+        "before_rule": "fuzzy_sequence_matcher",
+        "mineral_lexicon_or_hint": "Sodium Biborate / Borax (SFI Part I)",
+        "in_sfi_nonbotanical_table": true,
+        "matched_qualifiers": [
+          "venkaram"
+        ],
+        "after_tier": "UNRESOLVED",
+        "after_origin": "metal_or_mineral",
+        "after_species": null,
+        "after_mineral_hint": "Sodium Biborate / Borax (SFI Part I)",
+        "after_route": "nonbotanical_sfi_table"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0110_003",
+        "page": 110,
+        "tamil_name_query": "Venkaram",
+        "before_tier": "RESOLVED",
+        "before_species": "Allium cepa",
+        "before_rule": "fuzzy_sequence_matcher",
+        "mineral_lexicon_or_hint": "Sodium Biborate / Borax (SFI Part I)",
+        "in_sfi_nonbotanical_table": true,
+        "matched_qualifiers": [
+          "venkaram"
+        ],
+        "after_tier": "UNRESOLVED",
+        "after_origin": "metal_or_mineral",
+        "after_species": null,
+        "after_mineral_hint": "Sodium Biborate / Borax (SFI Part I)",
+        "after_route": "nonbotanical_sfi_table"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0111_002",
+        "page": 111,
+        "tamil_name_query": "Vellaip patanam",
+        "before_tier": "RESOLVED",
+        "before_species": "Cucumis sativus",
+        "before_rule": "prefix_first_word_PLUS_fuzzy",
+        "mineral_lexicon_or_hint": "Arsenic Trioxide / White Arsenic (SFI Part I)",
+        "in_sfi_nonbotanical_table": true,
+        "matched_qualifiers": [
+          "vellai",
+          "patanam"
+        ],
+        "after_tier": "UNRESOLVED",
+        "after_origin": "metal_or_mineral",
+        "after_species": null,
+        "after_mineral_hint": "Arsenic Trioxide / White Arsenic (SFI Part I)",
+        "after_route": "nonbotanical_mineral_lexicon"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0120_001",
+        "page": 120,
+        "tamil_name_query": "Venkaram",
+        "before_tier": "RESOLVED",
+        "before_species": "Allium cepa",
+        "before_rule": "fuzzy_sequence_matcher",
+        "mineral_lexicon_or_hint": "Sodium Biborate / Borax (SFI Part I)",
+        "in_sfi_nonbotanical_table": true,
+        "matched_qualifiers": [
+          "venkaram"
+        ],
+        "after_tier": "UNRESOLVED",
+        "after_origin": "metal_or_mineral",
+        "after_species": null,
+        "after_mineral_hint": "Sodium Biborate / Borax (SFI Part I)",
+        "after_route": "nonbotanical_sfi_table"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0150_001",
+        "page": 150,
+        "tamil_name_query": "Venkaram",
+        "before_tier": "RESOLVED",
+        "before_species": "Allium cepa",
+        "before_rule": "fuzzy_sequence_matcher",
+        "mineral_lexicon_or_hint": "Sodium Biborate / Borax (SFI Part I)",
+        "in_sfi_nonbotanical_table": true,
+        "matched_qualifiers": [
+          "venkaram"
+        ],
+        "after_tier": "UNRESOLVED",
+        "after_origin": "metal_or_mineral",
+        "after_species": null,
+        "after_mineral_hint": "Sodium Biborate / Borax (SFI Part I)",
+        "after_route": "nonbotanical_sfi_table"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0183_005",
+        "page": 183,
+        "tamil_name_query": "Vellaip patanam",
+        "before_tier": "RESOLVED",
+        "before_species": "Cucumis sativus",
+        "before_rule": "prefix_first_word_PLUS_fuzzy",
+        "mineral_lexicon_or_hint": "Arsenic Trioxide / White Arsenic (SFI Part I)",
+        "in_sfi_nonbotanical_table": true,
+        "matched_qualifiers": [
+          "vellai",
+          "patanam"
+        ],
+        "after_tier": "UNRESOLVED",
+        "after_origin": "metal_or_mineral",
+        "after_species": null,
+        "after_mineral_hint": "Arsenic Trioxide / White Arsenic (SFI Part I)",
+        "after_route": "nonbotanical_mineral_lexicon"
+      }
+    ],
+    "n_post_fix_strict_mineral_or_animal_lexicon_bypasses": 0,
+    "post_fix_strict_bypasses": [],
+    "n_post_fix_legitimate_qualifier_botanical_rows": 38,
+    "post_fix_qualifier_botanical_sample": [
+      {
+        "formulation_id": "SFIVOL1_P0034_003",
+        "page": 34,
+        "tamil_name_query": "Vellaippintu Tailam",
+        "resolved_scientific_name": "Allium sativum",
+        "matched_qualifiers": [
+          "vellai"
+        ],
+        "resolution_route": "prefix_first_word",
+        "resolution_confidence_tier": "LOW_CONFIDENCE"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0039_004",
+        "page": 39,
+        "tamil_name_query": "Karufic empaic caru",
+        "resolved_scientific_name": "Sesbania sesban",
+        "matched_qualifiers": [
+          "karu"
+        ],
+        "resolution_route": "fuzzy_sequence_matcher",
+        "resolution_confidence_tier": "LOW_CONFIDENCE"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0064_001",
+        "page": 64,
+        "tamil_name_query": "Karunapi",
+        "resolved_scientific_name": "Aconitum ferox",
+        "matched_qualifiers": [
+          "karu"
+        ],
+        "resolution_route": "fuzzy_sequence_matcher",
+        "resolution_confidence_tier": "LOW_CONFIDENCE"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0065_001",
+        "page": 65,
+        "tamil_name_query": "Karunapik kiJanku",
+        "resolved_scientific_name": "Aconitum ferox",
+        "matched_qualifiers": [
+          "karu"
+        ],
+        "resolution_route": "prefix_plus_fuzzy",
+        "resolution_confidence_tier": "LOW_CONFIDENCE"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0079_001",
+        "page": 79,
+        "tamil_name_query": "Karuficirakam",
+        "resolved_scientific_name": "Carum carvi",
+        "matched_qualifiers": [
+          "karu"
+        ],
+        "resolution_route": "fuzzy_sequence_matcher",
+        "resolution_confidence_tier": "LOW_CONFIDENCE"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0084_001",
+        "page": 84,
+        "tamil_name_query": "Karumpu vellam",
+        "resolved_scientific_name": "Saccharum officinarum",
+        "matched_qualifiers": [
+          "karu"
+        ],
+        "resolution_route": "prefix_first_word",
+        "resolution_confidence_tier": "LOW_CONFIDENCE"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0084_002",
+        "page": 84,
+        "tamil_name_query": "Akayak karutan kilaiku",
+        "resolved_scientific_name": "Corallocarpus epigaeus",
+        "matched_qualifiers": [
+          "karu"
+        ],
+        "resolution_route": "fuzzy_sequence_matcher",
+        "resolution_confidence_tier": "LOW_CONFIDENCE"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0085_001",
+        "page": 85,
+        "tamil_name_query": "Karuficirakam",
+        "resolved_scientific_name": "Carum carvi",
+        "matched_qualifiers": [
+          "karu"
+        ],
+        "resolution_route": "fuzzy_sequence_matcher",
+        "resolution_confidence_tier": "LOW_CONFIDENCE"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0085_002",
+        "page": 85,
+        "tamil_name_query": "Vellai venkayac céru _—",
+        "resolved_scientific_name": "Allium cepa",
+        "matched_qualifiers": [
+          "vellai"
+        ],
+        "resolution_route": "fuzzy_sequence_matcher",
+        "resolution_confidence_tier": "LOW_CONFIDENCE"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0086_003",
+        "page": 86,
+        "tamil_name_query": "Karuficirakam",
+        "resolved_scientific_name": "Carum carvi",
+        "matched_qualifiers": [
+          "karu"
+        ],
+        "resolution_route": "fuzzy_sequence_matcher",
+        "resolution_confidence_tier": "LOW_CONFIDENCE"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0101_001",
+        "page": 101,
+        "tamil_name_query": "Karuntulaci ilaic npr == = =~Do",
+        "resolved_scientific_name": "Ocimum tenuiflorum",
+        "matched_qualifiers": [
+          "karu"
+        ],
+        "resolution_route": "morphological_part_strip",
+        "resolution_confidence_tier": "LOW_CONFIDENCE"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0103_003",
+        "page": 103,
+        "tamil_name_query": "Vellai erukkam pit",
+        "resolved_scientific_name": "Calotropis procera",
+        "matched_qualifiers": [
+          "vellai"
+        ],
+        "resolution_route": "fuzzy_sequence_matcher",
+        "resolution_confidence_tier": "LOW_CONFIDENCE"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0105_001",
+        "page": 105,
+        "tamil_name_query": "Vellaic cattaranaiccamu",
+        "resolved_scientific_name": "Zaleya decandra",
+        "matched_qualifiers": [
+          "vellai"
+        ],
+        "resolution_route": "fuzzy_sequence_matcher",
+        "resolution_confidence_tier": "LOW_CONFIDENCE"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0111_003",
+        "page": 111,
+        "tamil_name_query": "Karuvélam picin",
+        "resolved_scientific_name": "Acacia nilotica",
+        "matched_qualifiers": [
+          "karu"
+        ],
+        "resolution_route": "exact_sfi_table",
+        "resolution_confidence_tier": "HIGH_CONFIDENCE"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0118_002",
+        "page": 118,
+        "tamil_name_query": "Karuficirakam",
+        "resolved_scientific_name": "Carum carvi",
+        "matched_qualifiers": [
+          "karu"
+        ],
+        "resolution_route": "fuzzy_sequence_matcher",
+        "resolution_confidence_tier": "LOW_CONFIDENCE"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0120_001",
+        "page": 120,
+        "tamil_name_query": "Vellaippintu",
+        "resolved_scientific_name": "Allium sativum",
+        "matched_qualifiers": [
+          "vellai"
+        ],
+        "resolution_route": "exact_sfi_table",
+        "resolution_confidence_tier": "HIGH_CONFIDENCE"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0120_002",
+        "page": 120,
+        "tamil_name_query": "Karutanklatkuc caru",
+        "resolved_scientific_name": "Corallocarpus epigaeus",
+        "matched_qualifiers": [
+          "karu"
+        ],
+        "resolution_route": "prefix_plus_fuzzy",
+        "resolution_confidence_tier": "LOW_CONFIDENCE"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0121_002",
+        "page": 121,
+        "tamil_name_query": "vellaippintu",
+        "resolved_scientific_name": "Allium sativum",
+        "matched_qualifiers": [
+          "vellai"
+        ],
+        "resolution_route": "exact_sfi_table",
+        "resolution_confidence_tier": "HIGH_CONFIDENCE"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0124_001",
+        "page": 124,
+        "tamil_name_query": "Karutankilanku (Dried",
+        "resolved_scientific_name": "Corallocarpus epigaeus",
+        "matched_qualifiers": [
+          "karu"
+        ],
+        "resolution_route": "morphological_part_strip",
+        "resolution_confidence_tier": "LOW_CONFIDENCE"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0125_001",
+        "page": 125,
+        "tamil_name_query": "Karuficirakam",
+        "resolved_scientific_name": "Carum carvi",
+        "matched_qualifiers": [
+          "karu"
+        ],
+        "resolution_route": "fuzzy_sequence_matcher",
+        "resolution_confidence_tier": "LOW_CONFIDENCE"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0125_004",
+        "page": 125,
+        "tamil_name_query": "Vellai venkayac cayu",
+        "resolved_scientific_name": "Allium cepa",
+        "matched_qualifiers": [
+          "vellai"
+        ],
+        "resolution_route": "fuzzy_sequence_matcher",
+        "resolution_confidence_tier": "LOW_CONFIDENCE"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0126_002",
+        "page": 126,
+        "tamil_name_query": "Vellaippuntu",
+        "resolved_scientific_name": "Allium sativum",
+        "matched_qualifiers": [
+          "vellai"
+        ],
+        "resolution_route": "fuzzy_sequence_matcher",
+        "resolution_confidence_tier": "LOW_CONFIDENCE"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0128_003",
+        "page": 128,
+        "tamil_name_query": "Vellaippintu",
+        "resolved_scientific_name": "Allium sativum",
+        "matched_qualifiers": [
+          "vellai"
+        ],
+        "resolution_route": "exact_sfi_table",
+        "resolution_confidence_tier": "HIGH_CONFIDENCE"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0134_001",
+        "page": 134,
+        "tamil_name_query": "Karumpu vellam \"1680 gms",
+        "resolved_scientific_name": "Saccharum officinarum",
+        "matched_qualifiers": [
+          "karu"
+        ],
+        "resolution_route": "prefix_first_word",
+        "resolution_confidence_tier": "LOW_CONFIDENCE"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0134_003",
+        "page": 134,
+        "tamil_name_query": "Karuntulacic caru",
+        "resolved_scientific_name": "Ocimum tenuiflorum",
+        "matched_qualifiers": [
+          "karu"
+        ],
+        "resolution_route": "prefix_first_word",
+        "resolution_confidence_tier": "LOW_CONFIDENCE"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0135_001",
+        "page": 135,
+        "tamil_name_query": "Karunkalip pattai",
+        "resolved_scientific_name": "Acacia catechu",
+        "matched_qualifiers": [
+          "karu"
+        ],
+        "resolution_route": "prefix_first_word",
+        "resolution_confidence_tier": "LOW_CONFIDENCE"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0135_001",
+        "page": 135,
+        "tamil_name_query": "Karumpu vellam",
+        "resolved_scientific_name": "Saccharum officinarum",
+        "matched_qualifiers": [
+          "karu"
+        ],
+        "resolution_route": "prefix_first_word",
+        "resolution_confidence_tier": "LOW_CONFIDENCE"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0136_001",
+        "page": 136,
+        "tamil_name_query": "Kattuk karunai",
+        "resolved_scientific_name": "Amorphophallus sylvaticus",
+        "matched_qualifiers": [
+          "karu"
+        ],
+        "resolution_route": "exact_sfi_table",
+        "resolution_confidence_tier": "HIGH_CONFIDENCE"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0136_001",
+        "page": 136,
+        "tamil_name_query": "Karak karunai",
+        "resolved_scientific_name": "Amorphophallus paeoniifolius",
+        "matched_qualifiers": [
+          "karu"
+        ],
+        "resolution_route": "exact_sfi_table",
+        "resolution_confidence_tier": "LOW_CONFIDENCE"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0136_001",
+        "page": 136,
+        "tamil_name_query": "Pitik karunai © =~",
+        "resolved_scientific_name": "Typhonium trilobatum",
+        "matched_qualifiers": [
+          "karu"
+        ],
+        "resolution_route": "fuzzy_sequence_matcher",
+        "resolution_confidence_tier": "LOW_CONFIDENCE"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0136_003",
+        "page": 136,
+        "tamil_name_query": "Karuficirakam",
+        "resolved_scientific_name": "Carum carvi",
+        "matched_qualifiers": [
+          "karu"
+        ],
+        "resolution_route": "fuzzy_sequence_matcher",
+        "resolution_confidence_tier": "LOW_CONFIDENCE"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0137_001",
+        "page": 137,
+        "tamil_name_query": "Karumpu vellam",
+        "resolved_scientific_name": "Saccharum officinarum",
+        "matched_qualifiers": [
+          "karu"
+        ],
+        "resolution_route": "prefix_first_word",
+        "resolution_confidence_tier": "LOW_CONFIDENCE"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0142_003",
+        "page": 143,
+        "tamil_name_query": "Karuficirakam",
+        "resolved_scientific_name": "Carum carvi",
+        "matched_qualifiers": [
+          "karu"
+        ],
+        "resolution_route": "fuzzy_sequence_matcher",
+        "resolution_confidence_tier": "LOW_CONFIDENCE"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0154_002",
+        "page": 154,
+        "tamil_name_query": "Matulampala iracam",
+        "resolved_scientific_name": "Punica granatum",
+        "matched_qualifiers": [
+          "iracam"
+        ],
+        "resolution_route": "morphological_part_strip",
+        "resolution_confidence_tier": "LOW_CONFIDENCE"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0162_003",
+        "page": 162,
+        "tamil_name_query": "Vellaippintu",
+        "resolved_scientific_name": "Allium sativum",
+        "matched_qualifiers": [
+          "vellai"
+        ],
+        "resolution_route": "exact_sfi_table",
+        "resolution_confidence_tier": "HIGH_CONFIDENCE"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0162_004",
+        "page": 162,
+        "tamil_name_query": "Karumpu vellam",
+        "resolved_scientific_name": "Saccharum officinarum",
+        "matched_qualifiers": [
+          "karu"
+        ],
+        "resolution_route": "prefix_first_word",
+        "resolution_confidence_tier": "LOW_CONFIDENCE"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0168_002",
+        "page": 168,
+        "tamil_name_query": "Karuficirakam a",
+        "resolved_scientific_name": "Carum carvi",
+        "matched_qualifiers": [
+          "karu"
+        ],
+        "resolution_route": "fuzzy_sequence_matcher",
+        "resolution_confidence_tier": "LOW_CONFIDENCE"
+      },
+      {
+        "formulation_id": "SFIVOL1_P0171_002",
+        "page": 171,
+        "tamil_name_query": "Karuficirakam",
+        "resolved_scientific_name": "Carum carvi",
+        "matched_qualifiers": [
+          "karu"
+        ],
+        "resolution_route": "fuzzy_sequence_matcher",
+        "resolution_confidence_tier": "LOW_CONFIDENCE"
+      }
+    ]
+  },
+  "item_2_1_resolution_route_distribution": {
+    "pre_fix_resolved_n": 1029,
+    "pre_fix_routes": [
+      {
+        "route": "exact_sfi_table",
+        "mention_count": 361,
+        "pct_of_resolved": 35.08
+      },
+      {
+        "route": "fuzzy_sequence_matcher",
+        "mention_count": 204,
+        "pct_of_resolved": 19.83
+      },
+      {
+        "route": "prefix_first_word_PLUS_fuzzy",
+        "mention_count": 128,
+        "pct_of_resolved": 12.44
+      },
+      {
+        "route": "prefix_first_word_fallback",
+        "mention_count": 100,
+        "pct_of_resolved": 9.72
+      },
+      {
+        "route": "suffix_or_prefix_first_word",
+        "mention_count": 83,
+        "pct_of_resolved": 8.07
+      },
+      {
+        "route": "orthographic_ai_ay_ey",
+        "mention_count": 58,
+        "pct_of_resolved": 5.64
+      },
+      {
+        "route": "space_collapsed_sfi_table",
+        "mention_count": 23,
+        "pct_of_resolved": 2.24
+      },
+      {
+        "route": "suffix_or_ortho_PLUS_fuzzy",
+        "mention_count": 20,
+        "pct_of_resolved": 1.94
+      },
+      {
+        "route": "suffix_part_strip",
+        "mention_count": 16,
+        "pct_of_resolved": 1.55
+      },
+      {
+        "route": "infix_part_split",
+        "mention_count": 16,
+        "pct_of_resolved": 1.55
+      },
+      {
+        "route": "morphological_variant_other",
+        "mention_count": 16,
+        "pct_of_resolved": 1.55
+      },
+      {
+        "route": "ocr_leading_bl_hl_to_el",
+        "mention_count": 4,
+        "pct_of_resolved": 0.39
+      }
+    ],
+    "pre_fix_imppat_routes": [
+      {
+        "imppat_route": "exact_imppat_canonical",
+        "mention_count": 987,
+        "pct_of_resolved": 95.92
+      },
+      {
+        "imppat_route": "imppat_synonym",
+        "mention_count": 25,
+        "pct_of_resolved": 2.43
+      },
+      {
+        "imppat_route": "imppat_fuzzy_binomial_092",
+        "mention_count": 11,
+        "pct_of_resolved": 1.07
+      },
+      {
+        "imppat_route": "no_imppat_id_unmapped",
+        "mention_count": 6,
+        "pct_of_resolved": 0.58
+      }
+    ],
+    "post_fix_resolved_n": 982,
+    "post_fix_routes": [
+      {
+        "route": "exact_sfi_table",
+        "mention_count": 367,
+        "pct_of_resolved": 37.37,
+        "shortest_examples": [
+          {
+            "query": "Napi",
+            "norm_len": 4,
+            "species": "Aconitum ferox",
+            "rule_detail": "napi~napi"
+          },
+          {
+            "query": "Omam",
+            "norm_len": 4,
+            "species": "Trachyspermum ammi",
+            "rule_detail": "omam~omam"
+          }
+        ]
+      },
+      {
+        "route": "fuzzy_sequence_matcher",
+        "mention_count": 231,
+        "pct_of_resolved": 23.52,
+        "shortest_examples": [
+          {
+            "query": "Mafical",
+            "norm_len": 7,
+            "species": "Rubia tinctorum",
+            "rule_detail": "mafical~masfical (r=0.9333)"
+          },
+          {
+            "query": "Vacampu",
+            "norm_len": 7,
+            "species": "Acorus calamus",
+            "rule_detail": "vacampu~vacampua (r=0.9333)"
+          }
+        ]
+      },
+      {
+        "route": "prefix_first_word",
+        "mention_count": 167,
+        "pct_of_resolved": 17.01,
+        "shortest_examples": [
+          {
+            "query": "Mulli vér",
+            "norm_len": 9,
+            "species": "Hygrophila auriculata",
+            "rule_detail": "mulli~mulli"
+          },
+          {
+            "query": "Attip pal",
+            "norm_len": 9,
+            "species": "Ficus racemosa",
+            "rule_detail": "atti~atti"
+          }
+        ]
+      },
+      {
+        "route": "prefix_plus_fuzzy",
+        "mention_count": 71,
+        "pct_of_resolved": 7.23,
+        "shortest_examples": [
+          {
+            "query": "Mafical ti}",
+            "norm_len": 10,
+            "species": "Rubia tinctorum",
+            "rule_detail": "mafical~masfical (r=0.9333)"
+          },
+          {
+            "query": "Kanralai vér _",
+            "norm_len": 12,
+            "species": "Aloe vera",
+            "rule_detail": "kanralai~karralai (r=0.8750)"
+          }
+        ]
+      },
+      {
+        "route": "orthographic_ai_ay_ey",
+        "mention_count": 60,
+        "pct_of_resolved": 6.11,
+        "shortest_examples": [
+          {
+            "query": "Enney",
+            "norm_len": 5,
+            "species": "Madhuca longifolia",
+            "rule_detail": "ennai~ennai"
+          },
+          {
+            "query": "Enney",
+            "norm_len": 5,
+            "species": "Madhuca longifolia",
+            "rule_detail": "ennai~ennai"
+          }
+        ]
+      },
+      {
+        "route": "morphological_part_strip",
+        "mention_count": 59,
+        "pct_of_resolved": 6.01,
+        "shortest_examples": [
+          {
+            "query": "Compu . a",
+            "norm_len": 7,
+            "species": "Foeniculum vulgare",
+            "rule_detail": "compu~compu"
+          },
+          {
+            "query": "Cukku a",
+            "norm_len": 7,
+            "species": "Zingiber officinale",
+            "rule_detail": "cukku~cukku"
+          }
+        ]
+      },
+      {
+        "route": "space_collapsed",
+        "mention_count": 24,
+        "pct_of_resolved": 2.44,
+        "shortest_examples": [
+          {
+            "query": "Na&pi",
+            "norm_len": 5,
+            "species": "Aconitum ferox",
+            "rule_detail": "napi~napi"
+          },
+          {
+            "query": "Na&pi",
+            "norm_len": 5,
+            "species": "Aconitum ferox",
+            "rule_detail": "napi~napi"
+          }
+        ]
+      },
+      {
+        "route": "ocr_leading_bl_hl_to_el",
+        "mention_count": 3,
+        "pct_of_resolved": 0.31,
+        "shortest_examples": [
+          {
+            "query": "Blam",
+            "norm_len": 4,
+            "species": "Elettaria cardamomum",
+            "rule_detail": "elam~elam"
+          },
+          {
+            "query": "Blam",
+            "norm_len": 4,
+            "species": "Elettaria cardamomum",
+            "rule_detail": "elam~elam"
+          }
+        ]
+      }
+    ],
+    "post_fix_imppat_routes": [
+      {
+        "imppat_route": "exact_imppat_canonical",
+        "mention_count": 943,
+        "pct_of_resolved": 96.03
+      },
+      {
+        "imppat_route": "imppat_synonym",
+        "mention_count": 23,
+        "pct_of_resolved": 2.34
+      },
+      {
+        "imppat_route": "imppat_fuzzy_binomial_092",
+        "mention_count": 10,
+        "pct_of_resolved": 1.02
+      },
+      {
+        "imppat_route": "no_imppat_id",
+        "mention_count": 6,
+        "pct_of_resolved": 0.61
+      }
+    ]
+  },
+  "item_2_2_confidence_tier_split": {
+    "definition": "HIGH_CONFIDENCE = exact normalized printed SFI/SPI authority string AND exact canonical IMPPAT binomial. LOW_CONFIDENCE = every resolution relying on fuzzy SequenceMatcher, prefix stripping, morphological suffix/infix stripping, space collapsing, orthographic -ai/-ay/-ey substitution, OCR letter substitution, or IMPPAT synonym/fuzzy binomial lookup.",
+    "pre_fix": {
+      "resolved_total": 1029,
+      "HIGH_CONFIDENCE": 346,
+      "HIGH_CONFIDENCE_pct": 33.62,
+      "LOW_CONFIDENCE": 683,
+      "LOW_CONFIDENCE_pct": 66.38
+    },
+    "post_fix": {
+      "resolved_total": 982,
+      "HIGH_CONFIDENCE": 352,
+      "HIGH_CONFIDENCE_pct": 35.85,
+      "LOW_CONFIDENCE": 630,
+      "LOW_CONFIDENCE_pct": 64.15
+    }
+  },
+  "item_2_3_stratified_expert_verification_sample": {
+    "sheet_path": "reports/siddha_expert_resolution_verification_50.csv",
+    "n_rows": 50,
+    "seed": 42,
+    "sampling_method": "Stratified by resolution route and confidence tier, over-sampling LOW_CONFIDENCE routes",
+    "counts_by_stratum": {
+      "HIGH_CONFIDENCE_exact": 8,
+      "LOW_oversample_pool": 7,
+      "UNRESOLVED_mineral_animal_check": 4,
+      "UNRESOLVED_botanical_gap": 4,
+      "LOW_ocr_leading_bl_hl_to_el": 3,
+      "LOW_space_collapsed": 3,
+      "LOW_fuzzy_sequence_matcher": 3,
+      "LOW_exact_sfi_table": 3,
+      "LOW_prefix_plus_fuzzy": 3,
+      "AMBIGUOUS_multi_species": 3,
+      "LOW_morphological_part_strip": 3,
+      "LOW_orthographic_ai_ay_ey": 3,
+      "LOW_prefix_first_word": 3
+    },
+    "counts_by_confidence_tier": {
+      "LOW_CONFIDENCE": 34,
+      "UNRESOLVED": 8,
+      "HIGH_CONFIDENCE": 8
+    },
+    "counts_by_route": {
+      "exact_sfi_table": 11,
+      "fuzzy_sequence_matcher": 8,
+      "prefix_first_word": 7,
+      "morphological_part_strip": 4,
+      "unresolved": 4,
+      "nonbotanical_fuzzy_sfi_table": 3,
+      "ocr_leading_bl_hl_to_el": 3,
+      "space_collapsed": 3,
+      "prefix_plus_fuzzy": 3,
+      "orthographic_ai_ay_ey": 3,
+      "nonbotanical_sfi_table": 1
+    }
+  },
+  "item_2_4_precision_upper_bound_statement": "Resolution precision is UNMEASURED pending human expert annotation (`cohens_kappa = null`). Prior to remediation, automated prefix and fuzzy matching produced verified false resolutions (17 Vellai*/Vellatiu* -> Cucumis sativus including 7 arsenic salts and 1 goat milk, 16 Venkaram [borax] -> Allium cepa, and 1 Mafical meluku [beeswax] -> Rubia tinctorum), demonstrating that rule-based resolutions introduce false positives. All coverage figures report botanical RECALL (matched / total) against parsed SFI Part I tables and must NOT be read as taxonomic accuracy."
+}

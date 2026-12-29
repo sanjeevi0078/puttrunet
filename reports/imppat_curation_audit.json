@@ -1,0 +1,205 @@
+{
+  "provenance": "COMPUTED",
+  "excluded_plant_parts": [
+    "plant cells/culture"
+  ],
+  "full_imppat": {
+    "raw_edges": 196220,
+    "culture_edges_removed": 553,
+    "clean_edges": 195667,
+    "culture_edge_fraction": 0.002818
+  },
+  "siddha_subset": {
+    "raw_edges": 88366,
+    "culture_edges_removed": 322,
+    "clean_edges": 88044,
+    "plants_with_culture_edges": 24,
+    "exclusive_plant_phy_pairs_removed": 118,
+    "unique_compounds_before": 11759,
+    "unique_compounds_after": 11704,
+    "culture_only_compounds_removed": 55,
+    "plants_with_chemistry_before": 1151,
+    "plants_with_chemistry_after": 1151,
+    "plants_losing_all_chemistry": 0,
+    "top_affected_plants": [
+      {
+        "plant": "Catharanthus roseus",
+        "culture_only_compounds_removed": 56
+      },
+      {
+        "plant": "Rauvolfia serpentina",
+        "culture_only_compounds_removed": 26
+      },
+      {
+        "plant": "Tabernaemontana divaricata",
+        "culture_only_compounds_removed": 9
+      },
+      {
+        "plant": "Gardenia jasminoides",
+        "culture_only_compounds_removed": 7
+      },
+      {
+        "plant": "Acorus calamus",
+        "culture_only_compounds_removed": 6
+      },
+      {
+        "plant": "Ruta graveolens",
+        "culture_only_compounds_removed": 3
+      },
+      {
+        "plant": "Atropa belladonna",
+        "culture_only_compounds_removed": 2
+      },
+      {
+        "plant": "Cheilocostus speciosus",
+        "culture_only_compounds_removed": 2
+      },
+      {
+        "plant": "Curcuma zedoaria",
+        "culture_only_compounds_removed": 2
+      },
+      {
+        "plant": "Allium sativum",
+        "culture_only_compounds_removed": 1
+      },
+      {
+        "plant": "Carthamus tinctorius",
+        "culture_only_compounds_removed": 1
+      },
+      {
+        "plant": "Citrus aurantiifolia",
+        "culture_only_compounds_removed": 1
+      },
+      {
+        "plant": "Lycopersicon esculentum",
+        "culture_only_compounds_removed": 1
+      },
+      {
+        "plant": "Morinda citrifolia",
+        "culture_only_compounds_removed": 1
+      }
+    ],
+    "catharanthus_roseus_culture_only_sample": [
+      {
+        "imppat_phy_id": "IMPPAT3_PHYID006103",
+        "chemical_name": "Zeatin O-glucoside riboside",
+        "plant_part": "plant cells/culture",
+        "reference_identifier": "CID_11713250"
+      },
+      {
+        "imppat_phy_id": "IMPPAT3_PHYID006018",
+        "chemical_name": "methyl (1R,11S,12S,17S)-12-ethyl-8,14-diazapentacyclo[9.5.2.01,9.02,7.014,17]octadeca-2,4,6,9-tetraene-10-carboxylate",
+        "plant_part": "plant cells/culture",
+        "reference_identifier": "CID_11023792"
+      },
+      {
+        "imppat_phy_id": "IMPPAT3_PHYID006009",
+        "chemical_name": "12-Chlorotabersonine",
+        "plant_part": "plant cells/culture",
+        "reference_identifier": "CID_25109982"
+      },
+      {
+        "imppat_phy_id": "IMPPAT3_PHYID006016",
+        "chemical_name": "19-epi-Ajmalicine",
+        "plant_part": "plant cells/culture",
+        "reference_identifier": "CID_179460"
+      },
+      {
+        "imppat_phy_id": "IMPPAT3_PHYID000076",
+        "chemical_name": "Linolenic acid",
+        "plant_part": "plant cells/culture",
+        "reference_identifier": "CID_5280934"
+      },
+      {
+        "imppat_phy_id": "IMPPAT3_PHYID006081",
+        "chemical_name": "Precondylocarpine",
+        "plant_part": "plant cells/culture",
+        "reference_identifier": "CID_5378966"
+      },
+      {
+        "imppat_phy_id": "IMPPAT3_PHYID003287",
+        "chemical_name": "Castasterone",
+        "plant_part": "plant cells/culture",
+        "reference_identifier": "CID_133534"
+      },
+      {
+        "imppat_phy_id": "IMPPAT3_PHYID003288",
+        "chemical_name": "N-(3-Methylbut-2-EN-1-YL)-9H-purin-6-amine",
+        "plant_part": "plant cells/culture",
+        "reference_identifier": "CID_92180"
+      },
+      {
+        "imppat_phy_id": "IMPPAT3_PHYID003289",
+        "chemical_name": "Riboprine",
+        "plant_part": "plant cells/culture",
+        "reference_identifier": "CID_24405"
+      },
+      {
+        "imppat_phy_id": "IMPPAT3_PHYID006093",
+        "chemical_name": "Vanillyl alcohol",
+        "plant_part": "plant cells/culture",
+        "reference_identifier": "CID_62348"
+      },
+      {
+        "imppat_phy_id": "IMPPAT3_PHYID006094",
+        "chemical_name": "Vanillyl beta-D-glucopyranoside",
+        "plant_part": "plant cells/culture",
+        "reference_identifier": "CID_21627672"
+      },
+      {
+        "imppat_phy_id": "IMPPAT3_PHYID003290",
+        "chemical_name": "Typhasterol",
+        "plant_part": "plant cells/culture",
+        "reference_identifier": "CID_13475120"
+      },
+      {
+        "imppat_phy_id": "IMPPAT3_PHYID004870",
+        "chemical_name": "1-O-Sinapoyl-beta-D-glucose",
+        "plant_part": "plant cells/culture",
+        "reference_identifier": "CID_5280406"
+      },
+      {
+        "imppat_phy_id": "IMPPAT3_PHYID006088",
+        "chemical_name": "N-desmethylequisetin",
+        "plant_part": "plant cells/culture",
+        "reference_identifier": "CID_91819764"
+      },
+      {
+        "imppat_phy_id": "IMPPAT3_PHYID006089",
+        "chemical_name": "Triptolide",
+        "plant_part": "plant cells/culture",
+        "reference_identifier": "CID_107985"
+      },
+      {
+        "imppat_phy_id": "IMPPAT3_PHYID006090",
+        "chemical_name": "Triptonide",
+        "plant_part": "plant cells/culture",
+        "reference_identifier": "CID_65411"
+      },
+      {
+        "imppat_phy_id": "IMPPAT3_PHYID006091",
+        "chemical_name": "Triptriolide",
+        "plant_part": "plant cells/culture",
+        "reference_identifier": "CID_58636974"
+      },
+      {
+        "imppat_phy_id": "IMPPAT3_PHYID002120",
+        "chemical_name": "Campestanol",
+        "plant_part": "plant cells/culture",
+        "reference_identifier": "CID_119394"
+      },
+      {
+        "imppat_phy_id": "IMPPAT3_PHYID002495",
+        "chemical_name": "Phytic acid",
+        "plant_part": "plant cells/culture",
+        "reference_identifier": "CID_890"
+      },
+      {
+        "imppat_phy_id": "IMPPAT3_PHYID005512",
+        "chemical_name": "Capsaicin",
+        "plant_part": "plant cells/culture",
+        "reference_identifier": "CID_1548943"
+      }
+    ]
+  }
+}

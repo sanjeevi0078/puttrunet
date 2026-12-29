@@ -1,0 +1,154 @@
+{
+  "scaffold_split_benchmarks": {
+    "cyp3a4_veith": {
+      "n_samples": 2467,
+      "prevalence": 0.4386,
+      "threshold": 0.27,
+      "auroc": 0.8963,
+      "auroc_95ci": [
+        0.8851,
+        0.9094
+      ],
+      "auprc": 0.8755,
+      "auprc_95ci": [
+        0.8613,
+        0.8915
+      ],
+      "mcc": 0.6029,
+      "mcc_95ci": [
+        0.576,
+        0.633
+      ],
+      "brier": 0.1315,
+      "ece": 0.0328,
+      "description": "PubChem AID 1851 / Veith Cytochrome P450 3A4 Inhibition (N=12,328)",
+      "n_train": 8629,
+      "n_val": 1232
+    },
+    "ames": {
+      "n_samples": 1457,
+      "prevalence": 0.5971,
+      "threshold": 0.49,
+      "auroc": 0.8405,
+      "auroc_95ci": [
+        0.8198,
+        0.8593
+      ],
+      "auprc": 0.889,
+      "auprc_95ci": [
+        0.8736,
+        0.904
+      ],
+      "mcc": 0.5185,
+      "mcc_95ci": [
+        0.4729,
+        0.5563
+      ],
+      "brier": 0.1605,
+      "ece": 0.0314,
+      "description": "Hansen AMES Bacterial Mutagenicity (N=7,278)",
+      "n_train": 5094,
+      "n_val": 727
+    },
+    "dili": {
+      "n_samples": 96,
+      "prevalence": 0.5208,
+      "threshold": 0.84,
+      "auroc": 0.9248,
+      "auroc_95ci": [
+        0.8702,
+        0.9687
+      ],
+      "auprc": 0.9268,
+      "auprc_95ci": [
+        0.8723,
+        0.9722
+      ],
+      "mcc": 0.6236,
+      "mcc_95ci": [
+        0.4779,
+        0.7705
+      ],
+      "brier": 0.1209,
+      "ece": 0.0816,
+      "description": "FDA Drug-Induced Liver Injury / DILIrank (N=475)",
+      "n_train": 332,
+      "n_val": 47
+    },
+    "herg": {
+      "n_samples": 132,
+      "prevalence": 0.7348,
+      "threshold": 0.7,
+      "auroc": 0.8158,
+      "auroc_95ci": [
+        0.7247,
+        0.8896
+      ],
+      "auprc": 0.9196,
+      "auprc_95ci": [
+        0.8759,
+        0.9549
+      ],
+      "mcc": 0.4524,
+      "mcc_95ci": [
+        0.2897,
+        0.6078
+      ],
+      "brier": 0.1377,
+      "ece": 0.0569,
+      "description": "hERG Potassium Channel Blockade Cardiotoxicity (N=655)",
+      "n_train": 458,
+      "n_val": 65
+    },
+    "tox21_sr_mmp": {
+      "n_samples": 515,
+      "prevalence": 0.1864,
+      "threshold": 0.25,
+      "auroc": 0.8854,
+      "auroc_95ci": [
+        0.8466,
+        0.9157
+      ],
+      "auprc": 0.6242,
+      "auprc_95ci": [
+        0.5284,
+        0.7121
+      ],
+      "mcc": 0.5104,
+      "mcc_95ci": [
+        0.4141,
+        0.5903
+      ],
+      "brier": 0.1003,
+      "ece": 0.0333,
+      "description": "NIH Tox21 Mitochondrial Membrane Potential Disruption (SR-MMP)",
+      "n_train": 4771,
+      "n_val": 524
+    },
+    "tox21_sr_p53": {
+      "n_samples": 624,
+      "prevalence": 0.1122,
+      "threshold": 0.37,
+      "auroc": 0.7997,
+      "auroc_95ci": [
+        0.742,
+        0.8563
+      ],
+      "auprc": 0.4628,
+      "auprc_95ci": [
+        0.3419,
+        0.5676
+      ],
+      "mcc": 0.3471,
+      "mcc_95ci": [
+        0.2064,
+        0.4626
+      ],
+      "brier": 0.0798,
+      "ece": 0.0348,
+      "description": "NIH Tox21 DNA-Damage p53 Stress Pathway Activation (SR-p53)",
+      "n_train": 5501,
+      "n_val": 649
+    }
+  }
+}

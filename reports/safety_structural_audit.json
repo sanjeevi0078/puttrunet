@@ -1,0 +1,667 @@
+{
+  "provenance": "COMPUTED",
+  "siddha_compounds_screened": 11704,
+  "siddha_plants_evaluated": 1151,
+  "per_smarts_alert_counts": {
+    "aristolochic_acid_core": {
+      "compounds_hit": 6,
+      "plants_affected": 4,
+      "plants_sample": [
+        "Aristolochia bracteolata",
+        "Aristolochia indica",
+        "Asarum europaeum",
+        "Vicia faba"
+      ]
+    },
+    "aristolactam_core": {
+      "compounds_hit": 10,
+      "plants_affected": 4,
+      "plants_sample": [
+        "Aristolochia bracteolata",
+        "Aristolochia indica",
+        "Piper longum",
+        "Piper nigrum"
+      ]
+    },
+    "pyrrolizidine_necines_1_2_unsat": {
+      "compounds_hit": 31,
+      "plants_affected": 15,
+      "plants_sample": [
+        "Ageratum conyzoides",
+        "Chenopodium album",
+        "Cordia dichotoma",
+        "Crotalaria juncea",
+        "Crotalaria laburnifolia",
+        "Crotalaria verrucosa",
+        "Cynoglossum zeylanicum",
+        "Emilia sonchifolia",
+        "Glycyrrhiza glabra",
+        "Heliotropium indicum",
+        "Heliotropium zeylanicum",
+        "Hemidesmus indicus",
+        "Indigofera tinctoria",
+        "Jatropha gossypiifolia",
+        "Tylophora indica"
+      ]
+    },
+    "cardenolide_butenolide_lactone": {
+      "compounds_hit": 97,
+      "plants_affected": 26,
+      "plants_sample": [
+        "Antiaris toxicaria",
+        "Asclepias curassavica",
+        "Azadirachta indica",
+        "Calotropis gigantea",
+        "Calotropis procera",
+        "Carissa carandas",
+        "Carissa spinarum",
+        "Cascabela thevetia",
+        "Cerbera manghas",
+        "Corchorus capsularis",
+        "Corchorus olitorius",
+        "Crotalaria juncea",
+        "Cryptolepis dubia",
+        "Cryptostegia grandiflora",
+        "Daucus carota",
+        "Dendrophthoe falcata",
+        "Lagenaria siceraria",
+        "Mallotus philippensis",
+        "Nerium oleander",
+        "Oxystelma esculentum",
+        "Oxystelma secamone",
+        "Pergularia daemia",
+        "Sarcostemma secamone",
+        "Solanum tuberosum",
+        "Stereospermum chelonoides",
+        "Streblus asper"
+      ]
+    }
+  },
+  "piper_longum_aristolactam_verification": [
+    {
+      "imppat_phy_id": "IMPPAT3_PHYID003616",
+      "chemical_name": "Aristolactam AII",
+      "canonical_smiles": "COc1c(O)cc2c3c(cc4ccccc4c13)NC2=O",
+      "aristolactam_core_matched": true,
+      "aristolochic_acid_core_matched": false
+    },
+    {
+      "imppat_phy_id": "IMPPAT3_PHYID010795",
+      "chemical_name": "Aristolactam BII",
+      "canonical_smiles": "COc1cc2c3c(cc4ccccc4c3c1OC)NC2=O",
+      "aristolactam_core_matched": true,
+      "aristolochic_acid_core_matched": false
+    },
+    {
+      "imppat_phy_id": "IMPPAT3_PHYID014104",
+      "chemical_name": "Aristolodione",
+      "canonical_smiles": "COc1c(O)cc2c3c(cc4ccccc4c13)N(C)C(=O)C2=O",
+      "aristolactam_core_matched": true,
+      "aristolochic_acid_core_matched": false
+    },
+    {
+      "imppat_phy_id": "IMPPAT3_PHYID003589",
+      "chemical_name": "Aristololactam",
+      "canonical_smiles": "COc1cccc2c1cc1c3c(cc4c(c32)OCO4)C(=O)N1",
+      "aristolactam_core_matched": true,
+      "aristolochic_acid_core_matched": false
+    },
+    {
+      "imppat_phy_id": "IMPPAT3_PHYID003607",
+      "chemical_name": "Cepharadione A",
+      "canonical_smiles": "CN1C(=O)C(=O)c2cc3c(c4c2c1cc1ccccc14)OCO3",
+      "aristolactam_core_matched": true,
+      "aristolochic_acid_core_matched": false
+    },
+    {
+      "imppat_phy_id": "IMPPAT3_PHYID010793",
+      "chemical_name": "Cepharadione B",
+      "canonical_smiles": "COc1cc2c3c(cc4ccccc4c3c1OC)N(C)C(=O)C2=O",
+      "aristolactam_core_matched": true,
+      "aristolochic_acid_core_matched": false
+    },
+    {
+      "imppat_phy_id": "IMPPAT3_PHYID010796",
+      "chemical_name": "Norcepharadione B",
+      "canonical_smiles": "COc1cc2c3c(cc4ccccc4c3c1OC)NC(=O)C2=O",
+      "aristolactam_core_matched": true,
+      "aristolochic_acid_core_matched": false
+    },
+    {
+      "imppat_phy_id": "IMPPAT3_PHYID010798",
+      "chemical_name": "Piperolactam A",
+      "canonical_smiles": "COc1cc2c3c(cc4ccccc4c3c1O)NC2=O",
+      "aristolactam_core_matched": true,
+      "aristolochic_acid_core_matched": false
+    }
+  ],
+  "n_plants_gaining_structural_flag_beyond_lexicon": 40,
+  "plants_gaining_structural_flag_beyond_lexicon": [
+    {
+      "plant": "Asarum europaeum",
+      "plant_id": "IMPPAT3_PLTID000351",
+      "safety_score": 0.05,
+      "safety_tier": "CONTRAINDICATED",
+      "structural_review_flag": false,
+      "is_culinary_food_plant": false,
+      "safety_rationale": "Aristolochic acid core SMARTS corroborated by Aristolochiaceae botanical lineage (Aristolochic acid); IARC Group 1 nephrotoxin/carcinogen."
+    },
+    {
+      "plant": "Crotalaria verrucosa",
+      "plant_id": "IMPPAT3_PLTID000897",
+      "safety_score": 0.5808,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": false,
+      "safety_rationale": "Flag for expert review (multi-compound SMARTS substructure alert: pyrrolizidine_necines_1_2_unsat across 2 compounds; computational structural flag requiring botanical/dose verification, not a toxicity assertion). ; Elevated predicted lead-constituent toxicity (mean=0.50) ; CYP3A4 inhibition alert (lead mean=0.49, max=0.94): caution with taxanes, vinca alkaloids, irinotecan & TKIs"
+    },
+    {
+      "plant": "Crotalaria juncea",
+      "plant_id": "IMPPAT3_PLTID000879",
+      "safety_score": 0.6406,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": false,
+      "safety_rationale": "Flag for expert review (multi-compound SMARTS substructure alert: cardenolide_butenolide_lactone, pyrrolizidine_necines_1_2_unsat across 6 compounds; computational structural flag requiring botanical/dose verification, not a toxicity assertion). ; Elevated predicted lead-constituent toxicity (mean=0.50)"
+    },
+    {
+      "plant": "Emilia sonchifolia",
+      "plant_id": "IMPPAT3_PLTID001196",
+      "safety_score": 0.6488,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": false,
+      "safety_rationale": "Flag for expert review (multi-compound SMARTS substructure alert: pyrrolizidine_necines_1_2_unsat across 2 compounds; computational structural flag requiring botanical/dose verification, not a toxicity assertion). ; Elevated predicted lead-constituent toxicity (mean=0.46)"
+    },
+    {
+      "plant": "Sarcostemma secamone",
+      "plant_id": "IMPPAT3_PLTID002734",
+      "safety_score": 0.6509,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": false,
+      "safety_rationale": "Flag for expert review (multi-compound SMARTS substructure alert: cardenolide_butenolide_lactone across 1 compounds; computational structural flag requiring botanical/dose verification, not a toxicity assertion). ; Elevated predicted lead-constituent toxicity (mean=0.45)"
+    },
+    {
+      "plant": "Indigofera tinctoria",
+      "plant_id": "IMPPAT3_PLTID001692",
+      "safety_score": 0.685,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": false,
+      "safety_rationale": "Flag for expert review (single-compound SMARTS substructure alert in IMPPAT: pyrrolizidine_necines_1_2_unsat on Indicine; computational flag requiring provenance verification, not a clinical toxicity assertion). ; Elevated predicted lead-constituent toxicity (mean=0.60) ; CYP3A4 inhibition alert (lead mean=0.69, max=0.84): caution with taxanes, vinca alkaloids, irinotecan & TKIs"
+    },
+    {
+      "plant": "Ageratum conyzoides",
+      "plant_id": "IMPPAT3_PLTID000116",
+      "safety_score": 0.75,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": false,
+      "safety_rationale": "Flag for expert review (multi-compound SMARTS substructure alert: pyrrolizidine_necines_1_2_unsat across 2 compounds; computational structural flag requiring botanical/dose verification, not a toxicity assertion)."
+    },
+    {
+      "plant": "Antiaris toxicaria",
+      "plant_id": "IMPPAT3_PLTID000257",
+      "safety_score": 0.75,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": false,
+      "safety_rationale": "Flag for expert review (multi-compound SMARTS substructure alert: cardenolide_butenolide_lactone across 18 compounds; computational structural flag requiring botanical/dose verification, not a toxicity assertion)."
+    },
+    {
+      "plant": "Asclepias curassavica",
+      "plant_id": "IMPPAT3_PLTID000353",
+      "safety_score": 0.75,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": false,
+      "safety_rationale": "Flag for expert review (multi-compound SMARTS substructure alert: cardenolide_butenolide_lactone across 14 compounds; computational structural flag requiring botanical/dose verification, not a toxicity assertion)."
+    },
+    {
+      "plant": "Carissa carandas",
+      "plant_id": "IMPPAT3_PLTID000593",
+      "safety_score": 0.75,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": false,
+      "safety_rationale": "Flag for expert review (multi-compound SMARTS substructure alert: cardenolide_butenolide_lactone across 1 compounds; computational structural flag requiring botanical/dose verification, not a toxicity assertion)."
+    },
+    {
+      "plant": "Carissa spinarum",
+      "plant_id": "IMPPAT3_PLTID000594",
+      "safety_score": 0.75,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": false,
+      "safety_rationale": "Flag for expert review (multi-compound SMARTS substructure alert: cardenolide_butenolide_lactone across 4 compounds; computational structural flag requiring botanical/dose verification, not a toxicity assertion)."
+    },
+    {
+      "plant": "Cerbera manghas",
+      "plant_id": "IMPPAT3_PLTID000648",
+      "safety_score": 0.75,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": false,
+      "safety_rationale": "Flag for expert review (multi-compound SMARTS substructure alert: cardenolide_butenolide_lactone across 8 compounds; computational structural flag requiring botanical/dose verification, not a toxicity assertion)."
+    },
+    {
+      "plant": "Corchorus capsularis",
+      "plant_id": "IMPPAT3_PLTID000816",
+      "safety_score": 0.75,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": false,
+      "safety_rationale": "Flag for expert review (multi-compound SMARTS substructure alert: cardenolide_butenolide_lactone across 5 compounds; computational structural flag requiring botanical/dose verification, not a toxicity assertion)."
+    },
+    {
+      "plant": "Corchorus olitorius",
+      "plant_id": "IMPPAT3_PLTID000819",
+      "safety_score": 0.75,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": false,
+      "safety_rationale": "Flag for expert review (multi-compound SMARTS substructure alert: cardenolide_butenolide_lactone across 12 compounds; computational structural flag requiring botanical/dose verification, not a toxicity assertion)."
+    },
+    {
+      "plant": "Crotalaria laburnifolia",
+      "plant_id": "IMPPAT3_PLTID000880",
+      "safety_score": 0.75,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": false,
+      "safety_rationale": "Flag for expert review (multi-compound SMARTS substructure alert: pyrrolizidine_necines_1_2_unsat across 2 compounds; computational structural flag requiring botanical/dose verification, not a toxicity assertion)."
+    },
+    {
+      "plant": "Cryptolepis dubia",
+      "plant_id": "IMPPAT3_PLTID000908",
+      "safety_score": 0.75,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": false,
+      "safety_rationale": "Flag for expert review (multi-compound SMARTS substructure alert: cardenolide_butenolide_lactone across 4 compounds; computational structural flag requiring botanical/dose verification, not a toxicity assertion)."
+    },
+    {
+      "plant": "Dendrophthoe falcata",
+      "plant_id": "IMPPAT3_PLTID001052",
+      "safety_score": 0.75,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": false,
+      "safety_rationale": "Flag for expert review (multi-compound SMARTS substructure alert: cardenolide_butenolide_lactone across 3 compounds; computational structural flag requiring botanical/dose verification, not a toxicity assertion)."
+    },
+    {
+      "plant": "Heliotropium indicum",
+      "plant_id": "IMPPAT3_PLTID001553",
+      "safety_score": 0.75,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": false,
+      "safety_rationale": "Flag for expert review (multi-compound SMARTS substructure alert: pyrrolizidine_necines_1_2_unsat across 20 compounds; computational structural flag requiring botanical/dose verification, not a toxicity assertion)."
+    },
+    {
+      "plant": "Mallotus philippensis",
+      "plant_id": "IMPPAT3_PLTID001977",
+      "safety_score": 0.75,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": false,
+      "safety_rationale": "Flag for expert review (multi-compound SMARTS substructure alert: cardenolide_butenolide_lactone across 3 compounds; computational structural flag requiring botanical/dose verification, not a toxicity assertion)."
+    },
+    {
+      "plant": "Pergularia daemia",
+      "plant_id": "IMPPAT3_PLTID002278",
+      "safety_score": 0.75,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": false,
+      "safety_rationale": "Flag for expert review (multi-compound SMARTS substructure alert: cardenolide_butenolide_lactone across 9 compounds; computational structural flag requiring botanical/dose verification, not a toxicity assertion)."
+    },
+    {
+      "plant": "Streblus asper",
+      "plant_id": "IMPPAT3_PLTID002952",
+      "safety_score": 0.75,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": false,
+      "safety_rationale": "Flag for expert review (multi-compound SMARTS substructure alert: cardenolide_butenolide_lactone across 5 compounds; computational structural flag requiring botanical/dose verification, not a toxicity assertion)."
+    },
+    {
+      "plant": "Stereospermum chelonoides",
+      "plant_id": "IMPPAT3_PLTID002949",
+      "safety_score": 0.7986,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": false,
+      "safety_rationale": "Flag for expert review (single-compound SMARTS substructure alert in IMPPAT: cardenolide_butenolide_lactone on Ouabain; computational flag requiring provenance verification, not a clinical toxicity assertion). ; Elevated predicted lead-constituent toxicity (mean=0.46)"
+    },
+    {
+      "plant": "Piper longum",
+      "plant_id": "IMPPAT3_PLTID002364",
+      "safety_score": 0.8,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": false,
+      "safety_rationale": "Flag for expert review (aristolactam_core SMARTS; computational flag, not a toxicity assertion): detected Aristolactam AII, Aristolactam BII, Aristolodione, Aristololactam, Cepharadione A, Cepharadione B. Plant aristolactams/4,5-dioxoaporphines are not nitro-aristolochic acid (IARC Group 1 covers aristolochic acid and AA-containing plants)."
+    },
+    {
+      "plant": "Piper nigrum",
+      "plant_id": "IMPPAT3_PLTID002366",
+      "safety_score": 0.8,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": false,
+      "safety_rationale": "Flag for expert review (aristolactam_core SMARTS; computational flag, not a toxicity assertion): detected Cepharadione A, Piperolactam D. Plant aristolactams/4,5-dioxoaporphines are not nitro-aristolochic acid (IARC Group 1 covers aristolochic acid and AA-containing plants)."
+    },
+    {
+      "plant": "Oxystelma secamone",
+      "plant_id": "IMPPAT3_PLTID002219",
+      "safety_score": 0.8009,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": false,
+      "safety_rationale": "Flag for expert review (single-compound SMARTS substructure alert in IMPPAT: cardenolide_butenolide_lactone on Oxylin; computational flag requiring provenance verification, not a clinical toxicity assertion). ; Elevated predicted lead-constituent toxicity (mean=0.45)"
+    },
+    {
+      "plant": "Tylophora indica",
+      "plant_id": "IMPPAT3_PLTID003160",
+      "safety_score": 0.8021,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": false,
+      "safety_rationale": "Flag for expert review (single-compound SMARTS substructure alert in IMPPAT: pyrrolizidine_necines_1_2_unsat on Alkaloid A; computational flag requiring provenance verification, not a clinical toxicity assertion). ; Elevated predicted lead-constituent toxicity (mean=0.45)"
+    },
+    {
+      "plant": "Oxystelma esculentum",
+      "plant_id": "IMPPAT3_PLTID002218",
+      "safety_score": 0.8072,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": false,
+      "safety_rationale": "Flag for expert review (single-compound SMARTS substructure alert in IMPPAT: cardenolide_butenolide_lactone on Oxylin; computational flag requiring provenance verification, not a clinical toxicity assertion). ; Elevated predicted lead-constituent toxicity (mean=0.42)"
+    },
+    {
+      "plant": "Glycyrrhiza glabra",
+      "plant_id": "IMPPAT3_PLTID001479",
+      "safety_score": 0.8438,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": true,
+      "safety_rationale": "Flag for expert review (single-compound SMARTS substructure alert in IMPPAT: pyrrolizidine_necines_1_2_unsat on [(7S,8S)-7-hydroxy-5,6,7,8-tetrahydro-3H-pyrrolizin-1-yl]methyl 2-hydroxy-2-[(1S)-1-hydroxyethyl]-3-methylbutanoate; computational flag requiring provenance verification, not a clinical toxicity assertion). ; CYP3A4 inhibition alert (lead mean=0.47, max=0.87): caution with taxanes, vinca alkaloids, irinotecan & TKIs"
+    },
+    {
+      "plant": "Vicia faba",
+      "plant_id": "IMPPAT3_PLTID003212",
+      "safety_score": 0.88,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": true,
+      "safety_rationale": "Flag for expert review (uncorroborated single-compound aristolochic_acid_core SMARTS alert / possible IMPPAT curation artifact on Aristolochic acid); outside Aristolochiaceae and not treated as confirmed IARC Group 1 exclusion without verification."
+    },
+    {
+      "plant": "Azadirachta indica",
+      "plant_id": "IMPPAT3_PLTID000388",
+      "safety_score": 0.9,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": true,
+      "safety_rationale": "Flag for expert review (single-compound SMARTS substructure alert in IMPPAT: cardenolide_butenolide_lactone on Limbocidin; computational flag requiring provenance verification, not a clinical toxicity assertion)."
+    },
+    {
+      "plant": "Chenopodium album",
+      "plant_id": "IMPPAT3_PLTID000669",
+      "safety_score": 0.9,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": false,
+      "safety_rationale": "Flag for expert review (single-compound SMARTS substructure alert in IMPPAT: pyrrolizidine_necines_1_2_unsat on Alkaloid A; computational flag requiring provenance verification, not a clinical toxicity assertion)."
+    },
+    {
+      "plant": "Cordia dichotoma",
+      "plant_id": "IMPPAT3_PLTID000821",
+      "safety_score": 0.9,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": false,
+      "safety_rationale": "Flag for expert review (single-compound SMARTS substructure alert in IMPPAT: pyrrolizidine_necines_1_2_unsat on Monocrotaline; computational flag requiring provenance verification, not a clinical toxicity assertion)."
+    },
+    {
+      "plant": "Cryptostegia grandiflora",
+      "plant_id": "IMPPAT3_PLTID000910",
+      "safety_score": 0.9,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": false,
+      "safety_rationale": "Flag for expert review (single-compound SMARTS substructure alert in IMPPAT: cardenolide_butenolide_lactone on Gitoxigenin; computational flag requiring provenance verification, not a clinical toxicity assertion)."
+    },
+    {
+      "plant": "Cynoglossum zeylanicum",
+      "plant_id": "IMPPAT3_PLTID000983",
+      "safety_score": 0.9,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": false,
+      "safety_rationale": "Flag for expert review (single-compound SMARTS substructure alert in IMPPAT: pyrrolizidine_necines_1_2_unsat on [(7S,8S)-7-hydroxy-5,6,7,8-tetrahydro-3H-pyrrolizin-1-yl]methyl 2-hydroxy-2-[(1S)-1-hydroxyethyl]-3-methylbutanoate; computational flag requiring provenance verification, not a clinical toxicity assertion)."
+    },
+    {
+      "plant": "Daucus carota",
+      "plant_id": "IMPPAT3_PLTID001027",
+      "safety_score": 0.9,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": true,
+      "safety_rationale": "Flag for expert review (single-compound SMARTS substructure alert in IMPPAT: cardenolide_butenolide_lactone on Digitoxigenin; computational flag requiring provenance verification, not a clinical toxicity assertion)."
+    },
+    {
+      "plant": "Heliotropium zeylanicum",
+      "plant_id": "IMPPAT3_PLTID001561",
+      "safety_score": 0.9,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": false,
+      "safety_rationale": "Flag for expert review (single-compound SMARTS substructure alert in IMPPAT: pyrrolizidine_necines_1_2_unsat on Monocrotaline; computational flag requiring provenance verification, not a clinical toxicity assertion)."
+    },
+    {
+      "plant": "Hemidesmus indicus",
+      "plant_id": "IMPPAT3_PLTID001566",
+      "safety_score": 0.9,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": false,
+      "safety_rationale": "Flag for expert review (single-compound SMARTS substructure alert in IMPPAT: pyrrolizidine_necines_1_2_unsat on Indicine; computational flag requiring provenance verification, not a clinical toxicity assertion)."
+    },
+    {
+      "plant": "Jatropha gossypiifolia",
+      "plant_id": "IMPPAT3_PLTID001770",
+      "safety_score": 0.9,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": false,
+      "safety_rationale": "Flag for expert review (single-compound SMARTS substructure alert in IMPPAT: pyrrolizidine_necines_1_2_unsat on Alkaloid A; computational flag requiring provenance verification, not a clinical toxicity assertion)."
+    },
+    {
+      "plant": "Lagenaria siceraria",
+      "plant_id": "IMPPAT3_PLTID001823",
+      "safety_score": 0.9,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": true,
+      "safety_rationale": "Flag for expert review (single-compound SMARTS substructure alert in IMPPAT: cardenolide_butenolide_lactone on Periplogenin; computational flag requiring provenance verification, not a clinical toxicity assertion)."
+    },
+    {
+      "plant": "Solanum tuberosum",
+      "plant_id": "IMPPAT3_PLTID002885",
+      "safety_score": 0.9,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": true,
+      "safety_rationale": "Flag for expert review (single-compound SMARTS substructure alert in IMPPAT: cardenolide_butenolide_lactone on k-Strophanthoside; computational flag requiring provenance verification, not a clinical toxicity assertion)."
+    }
+  ],
+  "n_food_or_single_compound_review_plants": 18,
+  "food_or_single_compound_review_plants": [
+    {
+      "plant": "Indigofera tinctoria",
+      "plant_id": "IMPPAT3_PLTID001692",
+      "safety_score": 0.685,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": false,
+      "safety_rationale": "Flag for expert review (single-compound SMARTS substructure alert in IMPPAT: pyrrolizidine_necines_1_2_unsat on Indicine; computational flag requiring provenance verification, not a clinical toxicity assertion). ; Elevated predicted lead-constituent toxicity (mean=0.60) ; CYP3A4 inhibition alert (lead mean=0.69, max=0.84): caution with taxanes, vinca alkaloids, irinotecan & TKIs"
+    },
+    {
+      "plant": "Stereospermum chelonoides",
+      "plant_id": "IMPPAT3_PLTID002949",
+      "safety_score": 0.7986,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": false,
+      "safety_rationale": "Flag for expert review (single-compound SMARTS substructure alert in IMPPAT: cardenolide_butenolide_lactone on Ouabain; computational flag requiring provenance verification, not a clinical toxicity assertion). ; Elevated predicted lead-constituent toxicity (mean=0.46)"
+    },
+    {
+      "plant": "Oxystelma secamone",
+      "plant_id": "IMPPAT3_PLTID002219",
+      "safety_score": 0.8009,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": false,
+      "safety_rationale": "Flag for expert review (single-compound SMARTS substructure alert in IMPPAT: cardenolide_butenolide_lactone on Oxylin; computational flag requiring provenance verification, not a clinical toxicity assertion). ; Elevated predicted lead-constituent toxicity (mean=0.45)"
+    },
+    {
+      "plant": "Tylophora indica",
+      "plant_id": "IMPPAT3_PLTID003160",
+      "safety_score": 0.8021,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": false,
+      "safety_rationale": "Flag for expert review (single-compound SMARTS substructure alert in IMPPAT: pyrrolizidine_necines_1_2_unsat on Alkaloid A; computational flag requiring provenance verification, not a clinical toxicity assertion). ; Elevated predicted lead-constituent toxicity (mean=0.45)"
+    },
+    {
+      "plant": "Oxystelma esculentum",
+      "plant_id": "IMPPAT3_PLTID002218",
+      "safety_score": 0.8072,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": false,
+      "safety_rationale": "Flag for expert review (single-compound SMARTS substructure alert in IMPPAT: cardenolide_butenolide_lactone on Oxylin; computational flag requiring provenance verification, not a clinical toxicity assertion). ; Elevated predicted lead-constituent toxicity (mean=0.42)"
+    },
+    {
+      "plant": "Glycyrrhiza glabra",
+      "plant_id": "IMPPAT3_PLTID001479",
+      "safety_score": 0.8438,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": true,
+      "safety_rationale": "Flag for expert review (single-compound SMARTS substructure alert in IMPPAT: pyrrolizidine_necines_1_2_unsat on [(7S,8S)-7-hydroxy-5,6,7,8-tetrahydro-3H-pyrrolizin-1-yl]methyl 2-hydroxy-2-[(1S)-1-hydroxyethyl]-3-methylbutanoate; computational flag requiring provenance verification, not a clinical toxicity assertion). ; CYP3A4 inhibition alert (lead mean=0.47, max=0.87): caution with taxanes, vinca alkaloids, irinotecan & TKIs"
+    },
+    {
+      "plant": "Vicia faba",
+      "plant_id": "IMPPAT3_PLTID003212",
+      "safety_score": 0.88,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": true,
+      "safety_rationale": "Flag for expert review (uncorroborated single-compound aristolochic_acid_core SMARTS alert / possible IMPPAT curation artifact on Aristolochic acid); outside Aristolochiaceae and not treated as confirmed IARC Group 1 exclusion without verification."
+    },
+    {
+      "plant": "Azadirachta indica",
+      "plant_id": "IMPPAT3_PLTID000388",
+      "safety_score": 0.9,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": true,
+      "safety_rationale": "Flag for expert review (single-compound SMARTS substructure alert in IMPPAT: cardenolide_butenolide_lactone on Limbocidin; computational flag requiring provenance verification, not a clinical toxicity assertion)."
+    },
+    {
+      "plant": "Chenopodium album",
+      "plant_id": "IMPPAT3_PLTID000669",
+      "safety_score": 0.9,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": false,
+      "safety_rationale": "Flag for expert review (single-compound SMARTS substructure alert in IMPPAT: pyrrolizidine_necines_1_2_unsat on Alkaloid A; computational flag requiring provenance verification, not a clinical toxicity assertion)."
+    },
+    {
+      "plant": "Cordia dichotoma",
+      "plant_id": "IMPPAT3_PLTID000821",
+      "safety_score": 0.9,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": false,
+      "safety_rationale": "Flag for expert review (single-compound SMARTS substructure alert in IMPPAT: pyrrolizidine_necines_1_2_unsat on Monocrotaline; computational flag requiring provenance verification, not a clinical toxicity assertion)."
+    },
+    {
+      "plant": "Cryptostegia grandiflora",
+      "plant_id": "IMPPAT3_PLTID000910",
+      "safety_score": 0.9,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": false,
+      "safety_rationale": "Flag for expert review (single-compound SMARTS substructure alert in IMPPAT: cardenolide_butenolide_lactone on Gitoxigenin; computational flag requiring provenance verification, not a clinical toxicity assertion)."
+    },
+    {
+      "plant": "Cynoglossum zeylanicum",
+      "plant_id": "IMPPAT3_PLTID000983",
+      "safety_score": 0.9,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": false,
+      "safety_rationale": "Flag for expert review (single-compound SMARTS substructure alert in IMPPAT: pyrrolizidine_necines_1_2_unsat on [(7S,8S)-7-hydroxy-5,6,7,8-tetrahydro-3H-pyrrolizin-1-yl]methyl 2-hydroxy-2-[(1S)-1-hydroxyethyl]-3-methylbutanoate; computational flag requiring provenance verification, not a clinical toxicity assertion)."
+    },
+    {
+      "plant": "Daucus carota",
+      "plant_id": "IMPPAT3_PLTID001027",
+      "safety_score": 0.9,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": true,
+      "safety_rationale": "Flag for expert review (single-compound SMARTS substructure alert in IMPPAT: cardenolide_butenolide_lactone on Digitoxigenin; computational flag requiring provenance verification, not a clinical toxicity assertion)."
+    },
+    {
+      "plant": "Heliotropium zeylanicum",
+      "plant_id": "IMPPAT3_PLTID001561",
+      "safety_score": 0.9,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": false,
+      "safety_rationale": "Flag for expert review (single-compound SMARTS substructure alert in IMPPAT: pyrrolizidine_necines_1_2_unsat on Monocrotaline; computational flag requiring provenance verification, not a clinical toxicity assertion)."
+    },
+    {
+      "plant": "Hemidesmus indicus",
+      "plant_id": "IMPPAT3_PLTID001566",
+      "safety_score": 0.9,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": false,
+      "safety_rationale": "Flag for expert review (single-compound SMARTS substructure alert in IMPPAT: pyrrolizidine_necines_1_2_unsat on Indicine; computational flag requiring provenance verification, not a clinical toxicity assertion)."
+    },
+    {
+      "plant": "Jatropha gossypiifolia",
+      "plant_id": "IMPPAT3_PLTID001770",
+      "safety_score": 0.9,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": false,
+      "safety_rationale": "Flag for expert review (single-compound SMARTS substructure alert in IMPPAT: pyrrolizidine_necines_1_2_unsat on Alkaloid A; computational flag requiring provenance verification, not a clinical toxicity assertion)."
+    },
+    {
+      "plant": "Lagenaria siceraria",
+      "plant_id": "IMPPAT3_PLTID001823",
+      "safety_score": 0.9,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": true,
+      "safety_rationale": "Flag for expert review (single-compound SMARTS substructure alert in IMPPAT: cardenolide_butenolide_lactone on Periplogenin; computational flag requiring provenance verification, not a clinical toxicity assertion)."
+    },
+    {
+      "plant": "Solanum tuberosum",
+      "plant_id": "IMPPAT3_PLTID002885",
+      "safety_score": 0.9,
+      "safety_tier": "CAUTION_MONITOR",
+      "structural_review_flag": true,
+      "is_culinary_food_plant": true,
+      "safety_rationale": "Flag for expert review (single-compound SMARTS substructure alert in IMPPAT: cardenolide_butenolide_lactone on k-Strophanthoside; computational flag requiring provenance verification, not a clinical toxicity assertion)."
+    }
+  ],
+  "wording_policy": "SMARTS substructure alerts are surfaced strictly as computational flags for expert review (not clinical toxicity assertions). Plant aristolactams are not aristolochic acid; IARC Group 1 applies specifically to aristolochic acids and AA-containing plants."
+}

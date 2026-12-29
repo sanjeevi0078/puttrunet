@@ -1,0 +1,421 @@
+{
+  "provenance": "COMPUTED",
+  "status": "COMPUTED",
+  "resolution_method": "Tamil_name_only_strict_on_disk_authority_lookup",
+  "botanical_hint_short_circuit_removed": true,
+  "spi_authority_files_on_disk": [],
+  "sfi_part1_table_files_on_disk": [
+    "Siddha_Formulary_of_India_Part_1.pdf"
+  ],
+  "spi_fetch_status": "BLOCKED_NOT_ON_DISK (Univ Pancasila EBUPT181123.pdf returned HTTP 567 TencentEdgeOne WAF across curl, browser UA, and webview browser; Vol II absent online)",
+  "precision_status_note": "UNMEASURED pending human expert annotation: all reported resolution percentages measure coverage/recall against on-disk tables and must NOT be read as taxonomic accuracy.",
+  "resolution_route_breakdown": {
+    "exact_sfi_table": {
+      "mention_count": 367,
+      "pct_of_resolved": 37.37
+    },
+    "fuzzy_sequence_matcher": {
+      "mention_count": 231,
+      "pct_of_resolved": 23.52
+    },
+    "prefix_first_word": {
+      "mention_count": 167,
+      "pct_of_resolved": 17.01
+    },
+    "prefix_plus_fuzzy": {
+      "mention_count": 71,
+      "pct_of_resolved": 7.23
+    },
+    "orthographic_ai_ay_ey": {
+      "mention_count": 60,
+      "pct_of_resolved": 6.11
+    },
+    "morphological_part_strip": {
+      "mention_count": 59,
+      "pct_of_resolved": 6.01
+    },
+    "space_collapsed": {
+      "mention_count": 24,
+      "pct_of_resolved": 2.44
+    },
+    "ocr_leading_bl_hl_to_el": {
+      "mention_count": 3,
+      "pct_of_resolved": 0.31
+    }
+  },
+  "imppat_match_route_breakdown": {
+    "exact_imppat_canonical": {
+      "mention_count": 943,
+      "pct_of_resolved": 96.03
+    },
+    "imppat_synonym": {
+      "mention_count": 23,
+      "pct_of_resolved": 2.34
+    },
+    "imppat_fuzzy_binomial_092": {
+      "mention_count": 10,
+      "pct_of_resolved": 1.02
+    },
+    "no_imppat_id": {
+      "mention_count": 6,
+      "pct_of_resolved": 0.61
+    }
+  },
+  "confidence_tier_breakdown": {
+    "HIGH_CONFIDENCE": {
+      "mention_count": 352,
+      "pct_of_resolved": 35.85
+    },
+    "LOW_CONFIDENCE": {
+      "mention_count": 630,
+      "pct_of_resolved": 64.15
+    }
+  },
+  "authority_source_breakdown": {
+    "Unresolved": 1206,
+    "Parsed_SFI_Part1_Table": 982,
+    "Parsed_SFI_Part1_Table_Ambiguous": 9
+  },
+  "origin_category_counts": {
+    "plant": 991,
+    "unknown": 782,
+    "metal_or_mineral": 323,
+    "animal": 101
+  },
+  "total_ingredient_mentions": 2197,
+  "unique_tamil_names": 1330,
+  "mention_tier_counts": {
+    "RESOLVED": 982,
+    "AMBIGUOUS": 9,
+    "UNRESOLVED": 1206
+  },
+  "mention_tier_percentages": {
+    "RESOLVED": 44.7,
+    "AMBIGUOUS": 0.41,
+    "UNRESOLVED": 54.89
+  },
+  "unique_name_tier_counts": {
+    "RESOLVED": 500,
+    "AMBIGUOUS": 2,
+    "UNRESOLVED": 828
+  },
+  "unique_name_tier_percentages": {
+    "RESOLVED": 37.59,
+    "AMBIGUOUS": 0.15,
+    "UNRESOLVED": 62.26
+  },
+  "dual_denominator_summary": {
+    "overall_mention_coverage": {
+      "resolved_mentions": 982,
+      "denominator_mentions": 2197,
+      "pct": 44.7,
+      "definition": "RESOLVED botanical mentions divided by all extracted SFI Part I ingredient mentions (includes 323 mineral/metal and 101 animal/dairy mentions)."
+    },
+    "botanical_eligible_resolution": {
+      "resolved_mentions": 982,
+      "denominator_mentions": 1773,
+      "excluded_mineral_mentions": 323,
+      "excluded_animal_mentions": 101,
+      "pct": 55.39,
+      "pct_1dp": 55.4,
+      "ambiguous_mentions": 9,
+      "matched_any_botanical_mentions": 991,
+      "matched_any_botanical_pct": 55.89,
+      "unique_resolved": 500,
+      "unique_botanical_eligible": 1126,
+      "unique_resolved_pct": 44.4,
+      "definition": "RESOLVED botanical mentions divided by potentially botanical SFI mentions after excluding 323 correctly classified mineral/metal/salt and 101 animal/dairy mentions (2,197 - 323 - 101 = 1,773)."
+    },
+    "spi_shaped_residual_gap": {
+      "no_authority_entry_mentions": 723,
+      "no_authority_entry_unique_names": 566,
+      "pct_of_botanical_eligible": 40.78,
+      "pct_of_all_mentions": 32.91,
+      "pct_of_unresolved_mentions": 59.51,
+      "definition": "Potentially botanical Siddha drug names absent from SFI Part I Single-Drug appendix tables that await SPI Vols. I\u2013II (data/raw/spi/) or classical Gunapadam nomenclature."
+    }
+  },
+  "unresolved_cause_breakdown": {
+    "no_authority_entry": {
+      "label": "No authority entry (awaiting SPI / Gunapadam or compound sub-formulation)",
+      "mention_count": 723,
+      "pct_of_unresolved_mentions": 59.51,
+      "pct_of_all_mentions": 32.91,
+      "unique_name_count": 566,
+      "pct_of_unresolved_unique": 68.19
+    },
+    "mineral": {
+      "label": "Metal / Mineral / Salt (non-botanical; routed to mineral safety screen)",
+      "mention_count": 323,
+      "pct_of_unresolved_mentions": 26.58,
+      "pct_of_all_mentions": 14.7,
+      "unique_name_count": 153,
+      "pct_of_unresolved_unique": 18.43
+    },
+    "animal": {
+      "label": "Animal / Zoological / Dairy origin (non-botanical)",
+      "mention_count": 101,
+      "pct_of_unresolved_mentions": 8.31,
+      "pct_of_all_mentions": 4.6,
+      "unique_name_count": 51,
+      "pct_of_unresolved_unique": 6.14
+    },
+    "ocr_illegible": {
+      "label": "OCR-illegible / digit-contaminated / fragment token",
+      "mention_count": 59,
+      "pct_of_unresolved_mentions": 4.86,
+      "pct_of_all_mentions": 2.69,
+      "unique_name_count": 58,
+      "pct_of_unresolved_unique": 6.99
+    },
+    "ambiguous": {
+      "label": "Ambiguous (multiple botanical candidate species)",
+      "mention_count": 9,
+      "pct_of_unresolved_mentions": 0.74,
+      "pct_of_all_mentions": 0.41,
+      "unique_name_count": 2,
+      "pct_of_unresolved_unique": 0.24
+    }
+  },
+  "top_20_unresolved_tamil_names": [
+    {
+      "normalized_key": "kantakam",
+      "tamil_name": "Kantakam",
+      "mention_count": 29,
+      "origin_category": "metal_or_mineral",
+      "unresolved_cause": "mineral"
+    },
+    {
+      "normalized_key": "intuppu",
+      "tamil_name": "Intuppu",
+      "mention_count": 19,
+      "origin_category": "unknown",
+      "unresolved_cause": "no_authority_entry"
+    },
+    {
+      "normalized_key": "tannir",
+      "tamil_name": "Tannir",
+      "mention_count": 19,
+      "origin_category": "unknown",
+      "unresolved_cause": "no_authority_entry"
+    },
+    {
+      "normalized_key": "tracam",
+      "tamil_name": "Tracam",
+      "mention_count": 15,
+      "origin_category": "metal_or_mineral",
+      "unresolved_cause": "mineral"
+    },
+    {
+      "normalized_key": "venkaram",
+      "tamil_name": "Venkaram",
+      "mention_count": 15,
+      "origin_category": "metal_or_mineral",
+      "unresolved_cause": "mineral"
+    },
+    {
+      "normalized_key": "viram",
+      "tamil_name": "Viram",
+      "mention_count": 14,
+      "origin_category": "metal_or_mineral",
+      "unresolved_cause": "mineral"
+    },
+    {
+      "normalized_key": "vetiyuppu",
+      "tamil_name": "Vetiyuppu",
+      "mention_count": 13,
+      "origin_category": "metal_or_mineral",
+      "unresolved_cause": "mineral"
+    },
+    {
+      "normalized_key": "iracam",
+      "tamil_name": "Iracam",
+      "mention_count": 12,
+      "origin_category": "metal_or_mineral",
+      "unresolved_cause": "mineral"
+    },
+    {
+      "normalized_key": "kottam",
+      "tamil_name": "Kottam",
+      "mention_count": 12,
+      "origin_category": "unknown",
+      "unresolved_cause": "no_authority_entry"
+    },
+    {
+      "normalized_key": "ney",
+      "tamil_name": "Ney",
+      "mention_count": 12,
+      "origin_category": "animal",
+      "unresolved_cause": "animal"
+    },
+    {
+      "normalized_key": "pacumpal",
+      "tamil_name": "Pacumpal",
+      "mention_count": 10,
+      "origin_category": "animal",
+      "unresolved_cause": "animal"
+    },
+    {
+      "normalized_key": "talakam",
+      "tamil_name": "Talakam",
+      "mention_count": 10,
+      "origin_category": "metal_or_mineral",
+      "unresolved_cause": "mineral"
+    },
+    {
+      "normalized_key": "ten",
+      "tamil_name": "T\u00e9n",
+      "mention_count": 10,
+      "origin_category": "animal",
+      "unresolved_cause": "animal"
+    },
+    {
+      "normalized_key": "nellikkay",
+      "tamil_name": "Nellikkay",
+      "mention_count": 9,
+      "origin_category": "unknown",
+      "unresolved_cause": "no_authority_entry"
+    },
+    {
+      "normalized_key": "kantam",
+      "tamil_name": "Kantam",
+      "mention_count": 8,
+      "origin_category": "metal_or_mineral",
+      "unresolved_cause": "mineral"
+    },
+    {
+      "normalized_key": "karuficirakam",
+      "tamil_name": "Karuficirakam",
+      "mention_count": 8,
+      "origin_category": "plant",
+      "unresolved_cause": "ambiguous"
+    },
+    {
+      "normalized_key": "pacuvin pal",
+      "tamil_name": "Pacuvin pal",
+      "mention_count": 8,
+      "origin_category": "unknown",
+      "unresolved_cause": "no_authority_entry"
+    },
+    {
+      "normalized_key": "ctrakam",
+      "tamil_name": "Ctrakam",
+      "mention_count": 7,
+      "origin_category": "unknown",
+      "unresolved_cause": "no_authority_entry"
+    },
+    {
+      "normalized_key": "tlinkam",
+      "tamil_name": "Tlinkam",
+      "mention_count": 7,
+      "origin_category": "unknown",
+      "unresolved_cause": "no_authority_entry"
+    },
+    {
+      "normalized_key": "pal tuttam",
+      "tamil_name": "Pal tuttam",
+      "mention_count": 6,
+      "origin_category": "metal_or_mineral",
+      "unresolved_cause": "mineral"
+    }
+  ],
+  "coverage_progression": {
+    "baseline_pass1_236_no_spi": {
+      "n_formulations_emitted": 236,
+      "total_ingredient_mentions": 2102,
+      "unique_tamil_names": 1299,
+      "resolved_mentions": 583,
+      "resolved_mentions_pct": 27.74,
+      "unresolved_mentions": 1519,
+      "unresolved_mentions_pct": 72.26,
+      "resolved_unique_pct": 25.94
+    },
+    "current_state": {
+      "n_formulations_extracted": 247,
+      "total_ingredient_mentions": 2197,
+      "unique_tamil_names": 1330,
+      "resolved_mentions": 982,
+      "resolved_mentions_pct": 44.7,
+      "unresolved_mentions": 1206,
+      "unresolved_mentions_pct": 54.89,
+      "resolved_unique": 500,
+      "resolved_unique_pct": 37.59,
+      "spi_ingested": false
+    }
+  },
+  "zero_unresolved_warning": false,
+  "unresolved_names_sample": [
+    "5, Atimaturam I part",
+    "Ak&yatt@marailaik",
+    "Akattiikaic",
+    "Akayat tamarai camilac caru",
+    "AkkirakZram",
+    "Akkirakdram",
+    "Alilaikal",
+    "Amai Otu",
+    "Amai dtu powder",
+    "Amanakku enney \" \"35 'pms",
+    "Amnaku Enney",
+    "Ampar",
+    "Amukkarak killathku",
+    "Anaikkaficotiilaic caru",
+    "Annap\u00e9ti",
+    "Anta otu",
+    "Antat tailam",
+    "Anukkard v\u00e9re cdru \u00a7-600 lits",
+    "Apin",
+    "Apini \u2014 Lpat i",
+    "Apiti + part",
+    "Appiraka parpam ~. =",
+    "Appirakap parpam",
+    "Aricit tippili",
+    "Arit&ram",
+    "Aritaram",
+    "Arita\u00e9ram",
+    "Arit\u00e9ram",
+    "Arrumanal",
+    "Arrut tummattic camtilac cru",
+    "Arttai",
+    "Artuppu - SS",
+    "AtStdtai v\u00e9r",
+    "AtSttdtaic caru",
+    "Attiilaiccdyu = Pitippukal _",
+    "Attuppu",
+    "Atutintap p&lai camtlam",
+    "Avil ney",
+    "Avin pal",
+    "Ayac centiiram",
+    "Ayac centiram",
+    "Ayap parpam",
+    "Ayap poti",
+    "Ayappofi",
+    "Ayappoti \u2014~ '{2parts* ' ie",
+    "Ayatttl",
+    "Bl",
+    "Blakkay",
+    "Blarici",
+    "Blumiccam palac cru"
+  ],
+  "ambiguous_names_sample": [
+    {
+      "tamil_name": "Karuficirakam",
+      "candidate_species": "Carum carvi|Nigella sativa"
+    },
+    {
+      "tamil_name": "Karuficirakam a",
+      "candidate_species": "Carum carvi|Nigella sativa"
+    }
+  ],
+  "expert_verification": "expert verification: not yet performed",
+  "corpus_mode": "sfi_part1_extracted_247",
+  "expert_verification_details": {
+    "status": "expert verification: not yet performed",
+    "expert_verification_performed": false,
+    "n_sampled": 50,
+    "n_reviewed": 0,
+    "cohens_kappa": null,
+    "percent_agreement": null,
+    "disagreement_count": 0,
+    "sheet_path": "siddha_expert_resolution_verification_50.csv"
+  }
+}

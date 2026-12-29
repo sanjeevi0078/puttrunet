@@ -1,0 +1,53 @@
+# PuttruNet — Publication .gitignore
+
+# Python environments & caches (must stay excluded across src/, dashboard/, scripts/, tests/)
+.venv/
+venv/
+env/
+**/__pycache__/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# OS & Matplotlib (MPLCONFIGDIR) cache artifacts
+.DS_Store
+.AppleDouble
+.LSOverride
+.matplotlib/
+mplconfig/
+matplotlib-cache/
+fontlist-*.json
+tex.cache/
+
+# Raw third-party datasets (exclude everything except provenance manifest)
+data/raw/**
+!data/raw/PROVENANCE_MANIFEST.json
+
+# Trained model checkpoints & local derived Parquet / DuckDB binaries
+models/**
+data/processed/*.parquet
+data/processed/sfi_part1_300dpi_ocr.jsonl
+data/processed/sfi_part1_tables_450dpi_ocr.jsonl
+neo4j_import/*.csv
+*.duckdb
+*.duckdb.wal
+
+# Explicitly retained targets (all non-cache source, tests, reports, schemas, and quarantined archive)
+!reports/
+!reports/figures/
+!reports/**/*.md
+!reports/**/*.json
+!reports/figures/*.png
+!neo4j_import/schema_and_import.cypher
+!data/unverified/
+!data/unverified/README.md
+!data/unverified/llm_reconstructed_formulations.jsonl
